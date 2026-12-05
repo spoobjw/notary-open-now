@@ -1,0 +1,47 @@
+---
+title: Maximum notary fees in all 50 states (+DC)
+description: Sourced table of the maximum fee a notary may charge in each state and D.C., with statute links and a verified or unverified label for every row.
+path: /notary-fees-by-state/
+type: article
+hub: states
+published: 2026-12-05
+last_checked: 2026-12-05
+related: [/free/, /open/, /online/, /about/]
+---
+This is the most a notary may charge for the notarial act itself, by state. A notary may charge less or nothing. Each row links to the statute, administrative rule or state agency page we read. **Coverage as of {{fees_checked}}: {{coverage}}** (51 jurisdictions).
+
+## At a glance
+
+- **$2:** Georgia, and New York (per person).
+- **$5:** Delaware, D.C., Hawaii (per signer), Idaho, Illinois, Mississippi, Missouri, Nebraska (acknowledgment), New Mexico, North Dakota, Ohio (not online), Oklahoma, South Carolina, Wisconsin (per document).
+- **$8:** Maryland.
+- **$10:** Alabama, Arizona, Connecticut (since July 1, 2026), Florida, Indiana, Michigan, Montana, New Hampshire, North Carolina, Oregon, Texas (first signature), Utah, Virginia, West Virginia, Wyoming.
+- **$15:** California, Colorado, Nevada (first signature), Washington.
+- **$25:** Rhode Island (per document).
+- **Tiered or special schedules:** New Jersey ($2.50, with $15 and $25 real-estate tiers), Pennsylvania ($5 plus $2 per additional name), Minnesota (see note below).
+- **No statutory dollar cap:** Alaska, Arkansas, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts (ordinary acts), South Dakota, Tennessee. Several of these require the notary to disclose the fee first. Vermont is **unverified**.
+
+## The table
+
+{{fees_table}}
+
+## How to read this table
+
+- **Maximum fee** means the legal ceiling for the notarial act, in person, per the cited source. Wording such as "per signature" or "per document" matters: a document with three signers can cost three times a per-signature fee.
+- **Travel, mileage and technology fees** are often allowed in addition to the capped fee, usually only if agreed in advance. See [open-now notaries](/open/) for examples.
+- **Remote online** figures come from the National Notary Association chart (updated {{nna_updated}}) and are shown for convenience. They were not each checked against state law. See [online notarization](/online/) for the remote figures we did confirm.
+- **Free by law** in a few narrow cases such as voting materials. See [free notaries](/free/).
+
+## Status labels
+
+- **Verified:** we read the statute, rule or state agency page and the figure (or the absence of a dollar cap) matches.
+- **Partly verified:** the source confirms part of the answer but not the headline number. Minnesota's statute caps oaths at $5 but sets acknowledgment fees at "the legal fees allowed other officers for like services" without a figure; the NNA chart lists $5.
+- **Unverified:** we could not confirm the figure from an official source. Vermont: the NNA chart lists no set fee, but the Vermont statute we found only covers the state's own commission fees.
+
+Where a statute page would not load from our systems, we read the same statute text through a public legal mirror (Justia, Cornell LII or public.law) and say so in the source label. The link points to the best available page. Laws change; always confirm with the state source before relying on a figure. See the [methodology](/about/) for how we check, and tell us about errors via the [repository issues](https://github.com/spoobjw/notary-open-now/issues).
+
+## What this page does not do
+
+It does not say whether a notarization is valid, whether a document will be accepted, or whether a particular notary is licensed. Ask the agency or business that requires your document, or check your state's official notary lookup.
+
+Related: [free notaries](/free/), [open-now notaries](/open/), [online notarization](/online/), [all states](/states/).
