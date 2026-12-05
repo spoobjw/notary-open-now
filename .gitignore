@@ -1,0 +1,10 @@
+local-preview/
+__pycache__/
+research/src/
+research/*.raw
+research/*.json
+research/*.out
+research/*.py
+research/t.html
+research/*.tmp
+.DS_Store

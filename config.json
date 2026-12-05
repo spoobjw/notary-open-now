@@ -1,0 +1,17 @@
+{
+  "site_name": "NotaryOpenNow",
+  "tagline": "Find free, cheap, open-now and online notaries, with sourced state fee limits.",
+  "base_url": "https://spoobjw.github.io/notary-open-now/",
+  "language": "en",
+  "contact_email": "",
+  "owner_label": "NotaryOpenNow editors",
+  "output_dir": "docs",
+  "copyright_year": 2026,
+  "nav": [
+    {"label": "Free", "path": "/free/"},
+    {"label": "Open now", "path": "/open/"},
+    {"label": "Online", "path": "/online/"},
+    {"label": "States", "path": "/states/"},
+    {"label": "About", "path": "/about/"}
+  ]
+}
