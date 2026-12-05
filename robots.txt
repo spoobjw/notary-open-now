@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spoobjw.github.io/notary-open-now/sitemap.xml
