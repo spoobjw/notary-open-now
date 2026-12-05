@@ -1,0 +1,29 @@
+---
+title: Online notarization
+description: Remote online notarization basics and the state fee limits we have confirmed for remote and electronic notarial acts.
+path: /online/
+type: hub
+hub: online
+last_checked: 2026-12-05
+---
+Remote online notarization (RON) lets a commissioned notary perform a notarial act over live audio-video instead of in person. Not every state allows it, rules differ, and some offices or agencies may not accept remotely notarized documents. Ask the party that requires your document whether it accepts them.
+
+## Fee limits for remote and electronic acts we confirmed
+
+| State | Remote or electronic act | Source |
+| --- | --- | --- |
+| Arizona | Same $10 maximum as in person | [State fees](/notary-fees-by-state/#az) |
+| Delaware | Up to $25 (electronic record) | [Delaware](/notary-fees-by-state/#de) |
+| Illinois | Up to $25 (electronic) | [Illinois](/notary-fees-by-state/#il) |
+| Maryland | Up to $30 (remote act) | [Maryland](/notary-fees-by-state/#md) |
+| New Hampshire | $25 per act | [New Hampshire](/notary-fees-by-state/#nh) |
+| Rhode Island | Up to $25 per document | [Rhode Island](/notary-fees-by-state/#ri) |
+| Washington | $25 per remote act | [Washington](/notary-fees-by-state/#wa) |
+
+The last column of the [main fee table](/notary-fees-by-state/) lists remote figures from the National Notary Association's chart for every state. Treat those as secondary and check the state source linked in each row.
+
+Platforms often add their own service or technology charges on top of the notary's fee, and some states regulate that separately. Compare the all-in price before you start a session.
+
+## Guides on this topic
+
+{{pages:online}}

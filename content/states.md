@@ -1,0 +1,15 @@
+---
+title: State-by-state notary guides
+description: Jump to any state's maximum notary fee and sources, covering all 50 states and the District of Columbia.
+path: /states/
+type: hub
+hub: states
+last_checked: 2026-12-05
+---
+Each state sets its own notary fee rules. The [full comparison table](/notary-fees-by-state/) has the maximum fee, what the source says, a citation and links for every state and D.C. Jump straight to one:
+
+{{state_index}}
+
+## More state guides
+
+{{pages:states}}
