@@ -1,0 +1,5 @@
+# CHANGELOG
+One line per shipped page. Format: `YYYY-MM-DD | /path/ | title | note`
+
+2026-12-05 | / | Home | Initial site: home, hubs (/free/, /open/, /online/, /states/), /about/, /affiliate-disclosure/, /privacy/, sitemap.xml, robots.txt
+2026-12-05 | /notary-fees-by-state/ | Maximum notary fees in all 50 states (+DC) | First content page. 51 rows: 49 verified, 1 partly verified (MN), 1 unverified (VT)

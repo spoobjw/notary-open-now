@@ -8,3 +8,4 @@ research/*.py
 research/t.html
 research/*.tmp
 .DS_Store
+docs/

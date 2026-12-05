@@ -1,6 +1,6 @@
 # NotaryOpenNow
 
-Static directory of notary fee limits and finder guides. Source: `content/*.md` (Markdown + front matter) and `data/fees.json`. Rendered site: `docs/` (served by GitHub Pages from `main` / `docs`).
+Static directory of notary fee limits and finder guides. Source: `content/*.md` (Markdown + front matter) and `data/fees.json`. Rendered site: `docs/` (local, gitignored); deployed to the `gh-pages` branch, served by GitHub Pages.
 
     python3 render.py                      # production build into docs/
     python3 tools/check_site.py            # lint: links, anchors, titles, descriptions, sitemap
