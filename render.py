@@ -224,6 +224,7 @@ class Site:
     def build_page(self, p):
         meta, body = p["meta"], p["body"]
         md = markdown.markdown(self.expand(body), extensions=["extra", "sane_lists"], output_format="html5")
+        md = md.replace("<table>", '<div class="tablewrap"><table class="plain">').replace("</table>\n", "</table></div>\n") if "<table>" in md else md
         md = self.rewrite(md)
         kind = meta.get("type", "page")
         head = ""
