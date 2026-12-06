@@ -6,7 +6,7 @@ Rule: every page must be verifiable from official or first-party sources. Busine
 | # | Status | Working title / target query | Suggested path | Sources to use | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 1 | done 2026-12-05 | Maximum notary fees in all 50 states (+DC) | /notary-fees-by-state/ | Statutes + SOS pages | Shipped |
-| 2 | todo | Does Bank of America notarize for free? | /free/bank-of-america-notary/ | bankofamerica.com notary FAQ / branch services page | From research (Reddit: "my bank refused to notarize"). State what is customers-only, ID rules, how to check a branch; no validity advice |
+| 2 | done 2026-12-05 | Does Bank of America notarize for free? | /free/bank-of-america-notary/ | bankofamerica.com notary FAQ / branch services page | From research (Reddit: "my bank refused to notarize"). State what is customers-only, ID rules, how to check a branch; no validity advice |
 | 3 | todo | Does Chase notarize for free? | /free/chase-notary/ | chase.com notary FAQ | Same template as #2; link back to hub |
 | 4 | todo | Does Wells Fargo notarize for free? | /free/wells-fargo-notary/ | wellsfargo.com | Same template |
 | 5 | todo | Does Citibank / US Bank / PNC / Capital One notarize for free? (one page per bank, start with US Bank) | /free/us-bank-notary/ | bank's own page | Split into one page per bank, 4 pages |
@@ -42,3 +42,5 @@ Rule: every page must be verifiable from official or first-party sources. Busine
 | 35 | todo | How to become a notary in [state] cost overview (hub for notary-side content) | /states/become-a-notary-costs/ | SOS fee pages (application, bond, stamp) | Future supplies/bond affiliate fit |
 | 36 | todo | Notary fee Colorado / Washington / Arizona / Virginia / New Jersey (one page each) | /states/<state>-notary-fees/ | Statutes | Continue per-state series by population |
 | 37 | todo | Quarterly re-check of the fee table | /notary-fees-by-state/ | All source links | Update last_checked and the Status column; log in CHANGELOG |
+| 38 | todo | Notary refused: no certificate on my document (acknowledgment vs jurat, who chooses) | /open/notary-no-certificate/ | State SOS notary handbooks (e.g., CA, IL) on notary not choosing the act; no validity advice | Trend 2026-12-05: Reddit r/BankOfAmerica thread on a branch notary refusing a document without an acknowledgment certificate; recurring refusal reason on bank pages |
+| 39 | todo | Notarized or certified bank statement for a visa: what banks actually offer | /free/notarized-bank-statement/ | Banks' own pages only; consular/agency pages for what they require | Trend 2026-12-05: Reddit question (online bank refused); only state what first-party pages say; send readers to the requiring agency |

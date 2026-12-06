@@ -10,3 +10,12 @@ Log every affiliate / referral email, form submission and reply. Nothing is sent
 - Only legitimate programs; no pay-for-placement; no commission influences fee data or rankings.
 - Update `ops/AFFILIATES.md` status when anything changes, and `content/affiliate-disclosure.md` before any affiliate link goes live.
 - Outreach mailbox: notaryopennow@agentmail.to (display name Brian Witherspoon). Do not use spoonbjw@agentmail.to or school Gmail.
+
+- 2026-12-05 17:19 MT | OneNotary | sales@onenotary.com | Referral partner inquiry sent (Brian approved in chat) | AgentMail thread c886e242-7f30-4c3b-a075-0ad249e7e26a | awaiting reply
+
+- 2026-12-05 17:44 MT | Proof (Notarize) | notarize.com/partner | Brian submitted partner signup form himself | awaiting approval
+
+- 2026-12-05 17:41 MT | Proof (Notarize) | email from referral@notarize.com | Reply received: "We received your Notarize Affiliate application" — automated acknowledgment; says submissions are reviewed within 24 hours; 10% commission per notarization via the link; weekly click/conversion emails; monthly payouts via Checkbook.io | AgentMail thread 573ac5f1-15b0-4e42-87a2-7cc2c264e117 | no action needed
+- 2026-12-05 18:41 MT | Proof (Notarize) | email from referral@notarize.com | Reply received: "Welcome to the Notarize Affiliate Program" — APPROVED. Issued a personal affiliate link (app.proof.com/referral?campaign=...; full URL in the AgentMail thread); 10% commission per completed online notarization; weekly analytics emails; monthly payouts via Checkbook.io. Asks nothing further beyond sharing the link. | AgentMail thread 52ee60af-4cdf-4b4b-8020-a0354b69694d | Not replied. No link added to the site. Needs Brian's decision before any link goes live (disclosure update + rel="sponsored"; Proof terms §5 says marketing materials about Proof need Proof's approval)
+- 2026-12-05 21:58 MT check | OneNotary | sales@onenotary.com | No reply yet to the 17:19 MT inquiry (thread c886e242-7f30-4c3b-a075-0ad249e7e26a has only our sent message) | awaiting reply
+

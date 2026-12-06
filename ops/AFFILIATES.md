@@ -1,6 +1,6 @@
 # AFFILIATES
 
-Status key: not applied | applied | approved | rejected | live. **Everything below is currently "not applied". Nothing has been signed up for or emailed.** Research below was read from first-party pages on 2026-12-05 (America/Denver). Before any link goes live: update `content/affiliate-disclosure.md`, mark links `rel="sponsored"`, add a disclosure line near the link.
+Status key: not applied | applied | approved | rejected | live. **Status as of 2026-12-05 night: Proof/Notarize approved (not live); OneNotary emailed, awaiting reply; all others not applied.** Research below was read from first-party pages on 2026-12-05 (America/Denver). Before any link goes live: update `content/affiliate-disclosure.md`, mark links `rel="sponsored"`, add a disclosure line near the link.
 
 Suggested order if Brian approves applications: (1) Proof/Notarize form, (2) NotaryLive form, (3) send the OneNotary email, (4) decide on BlueNotary only after clarifying the paid-plan requirement, (5) SIGNiX if we cover platform/notary-side tools, (6) later programs. See `ops/OUTREACH_DRAFTS.md` for unsent email text. Log any send or form in `ops/OUTREACH_LOG.md`.
 
@@ -21,7 +21,7 @@ Suggested order if Brian approves applications: (1) Proof/Notarize form, (2) Not
 | What Brian must provide | Legal name, mailing address, payable-to name, W-9, site URL (https://spoobjw.github.io/notary-open-now/), a short honest description of promotion (online-notarization and related guides; disclosed sponsored links; no inflated traffic claims). Payouts are digital via Checkbook.io and/or Bill.com (page copy conflicts). |
 | New-site likelihood | **Possible, not guaranteed.** No traffic floor is published. Approval is discretionary and they will see that the site is new and small if we say so in the "how will you promote" field (we should). Other small review sites have been accepted, but that is not a promise. The 15-transaction payout threshold is the bigger practical hurdle than joining. |
 | Fit | High. Consumer remote online notarization matches `/online/` and future comparison pages. |
-| Status | not applied |
+| Status | **approved 2026-12-05** (Brian submitted the form himself ~17:4x MT; welcome email from referral@notarize.com at 18:41 MT with a personal link `https://app.proof.com/referral?campaign=ecc9167e-eaa7-49de-afeb-6b5ba5ae18f7`). **Not live**: no link on the site until Brian approves placement, `content/affiliate-disclosure.md` is updated, and links use `rel="sponsored"`. Check terms §5 (Proof approval of marketing materials) first. |
 | Notes | Distinct from Proof's peer-to-peer "Refer-a-Friend" ($5 credit, businesses ineligible). Do not use that program for the site. |
 
 ### 2. NotaryLive — Affiliate Program — **self-serve signup, then approval**
@@ -127,3 +127,6 @@ Suggested order if Brian approves applications: (1) Proof/Notarize form, (2) Not
 - Only legitimate programs; no pay-for-placement; no commission influences fee data or rankings.
 - Update this file when anything changes, and `content/affiliate-disclosure.md` before any affiliate link goes live.
 - Do not sign up, submit forms, or send email without Brian's approval of that specific action.
+
+## Status update 2026-12-05
+- Proof (Notarize): APPLIED by Brian via notarize.com/partner on 2026-12-05; awaiting approval. Add link only after approval, with disclosure.
