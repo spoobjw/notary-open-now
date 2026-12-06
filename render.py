@@ -188,6 +188,8 @@ class Site:
         legal = [("About &amp; methodology", "/about/"), ("Affiliate disclosure", "/affiliate-disclosure/"), ("Privacy", "/privacy/")]
         fl = "".join(f'<li><a href="{self.href(p)}">{n}</a></li>' for n, p in footer_links)
         ll = "".join(f'<li><a href="{self.href(p)}">{n}</a></li>' for n, p in legal)
+        contact = CFG.get("contact_email") or ""
+        contact_html = (f'<br>Contact: <a href="mailto:{esc(contact)}">{esc(contact)}</a>' if contact else "")
         return f"""<!doctype html>
 <html lang="{CFG['language']}">
 <head>
@@ -212,7 +214,7 @@ class Site:
 {inner[1]}
 </main>
 <footer class="site"><div class="wrap"><div class="cols">
-<div><strong>{esc(CFG['site_name'])}</strong><br>{esc(CFG['tagline'])}<br>Independent. No pay-for-placement.</div>
+<div><strong>{esc(CFG['site_name'])}</strong><br>{esc(CFG['tagline'])}<br>Independent. No pay-for-placement.{contact_html}</div>
 <ul style="list-style:none;padding:0;margin:0">{fl}</ul>
 <ul style="list-style:none;padding:0;margin:0">{ll}</ul>
 </div>
