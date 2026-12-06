@@ -15,4 +15,4 @@ In the future we may link to online notarization services or related products an
 - No business can pay to be listed or ranked higher. There is no pay-for-placement on this site.
 - Compensation does not cost you more.
 
-Questions or concerns: see [about and methodology](/about/) for how to reach us.
+Questions or concerns: email [notaryopennow@agentmail.to](mailto:notaryopennow@agentmail.to) or see [about and methodology](/about/).

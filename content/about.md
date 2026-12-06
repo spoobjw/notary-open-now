@@ -30,7 +30,11 @@ When a government page cannot be opened by our systems, we read the same statute
 
 ## Corrections
 
-Laws change. If you find an out-of-date figure or a broken source link, open an issue at [github.com/spoobjw/notary-open-now/issues](https://github.com/spoobjw/notary-open-now/issues) with the state and the source. We re-check and update the "last checked" date.
+Laws change. If you find an out-of-date figure or a broken source link, email [notaryopennow@agentmail.to](mailto:notaryopennow@agentmail.to) or open an issue at [github.com/spoobjw/notary-open-now/issues](https://github.com/spoobjw/notary-open-now/issues) with the state and the source. We re-check and update the "last checked" date.
+
+## Contact
+
+Questions, corrections and press: [notaryopennow@agentmail.to](mailto:notaryopennow@agentmail.to).
 
 ## Contents
 

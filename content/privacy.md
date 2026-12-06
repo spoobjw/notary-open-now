@@ -22,3 +22,7 @@ Pages link to official government sources and other sites. Their privacy practic
 ## Changes
 
 If we add analytics, advertising, email signup or affiliate tracking, we will update this page first and say what is collected and why. See the [affiliate disclosure](/affiliate-disclosure/) for referral links.
+
+## Contact
+
+Questions about this notice: [notaryopennow@agentmail.to](mailto:notaryopennow@agentmail.to).
