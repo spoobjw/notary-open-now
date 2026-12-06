@@ -10,7 +10,7 @@ We do not yet publish live opening hours, because hours change often and an out-
 
 ## Before you drive
 
-1. **Call and confirm** the notary is on site now and can handle your document type.
+1. **Call and confirm** the notary is on site now and can handle your document type. Banks often require an appointment; for example, [Bank of America](/free/bank-of-america-notary/) asks you to schedule one.
 2. **Ask the total price** including any travel or after-hours charge.
 3. **Bring valid photo ID** and leave the document unsigned if the notary must watch you sign (do not sign early).
 4. Ask whether the notary can use **remote online notarization** if you cannot get to a location. See [online notarization](/online/).
