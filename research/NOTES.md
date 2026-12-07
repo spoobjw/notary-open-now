@@ -12,3 +12,10 @@ Corrections vs. my first-guess citations (several well-known "fee" cites were wr
 Sites that block this box's curl (403/000): leginfo.legislature.ca.gov, ltgov.alaska.gov, ilga.gov, mass.gov, nysenate.gov, justia, sos.tn.gov, maine.gov. Those were read through WebFetch/search quotes or a public mirror; the links in the table go to the official page where one exists.
 
 Open items for later nights: find an official Vermont statement on notary fees; confirm Minnesota's acknowledgment fee (Minn. Stat. § 357.17(6) defers to other officers' fees; possibly Minn. Stat. ch. 357 for deed acknowledgments); read DC Mayor's rule (17 DCMR § 2425) directly; re-check every row each quarter.
+
+## 2026-12-06 Chase notary (/free/chase-notary/)
+Raw downloads in research/src/chase/ (gitignored). Read on 2026-12-06:
+- https://www.chase.com/content/dam/chase-ux/documents/digital/resources/general_products_and_services_offered_at_branches.pdf : "Notary Services" in list "GENERALLY OFFERED as of 12/31/2025"; full-service vs Companion branches; "no material differences in the cost of services at Chase branches"; hours wording.
+- https://www.chase.com/personal/banking/education/basics/what-are-notary-services : generic ("banks may provide them for free to their account holders"; "availability can differ by location"; ID varies by state; signing beforehand "may make it invalid").
+- https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf (effective 11/15/2026): no notary line in fee schedule. Deposit account agreement PDF: 0 mentions of "notar".
+- Old guessed URLs chase.com/personal/branch-services/notary etc. are 404; Chase has no notary FAQ page. Cross-check: usanotary.net and erranddesk.com (Oct-Nov 2026) reach the same conclusion (no published price/eligibility).
