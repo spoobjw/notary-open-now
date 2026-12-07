@@ -6,7 +6,7 @@ type: article
 hub: free
 published: 2026-12-05
 last_checked: 2026-12-05
-related: [/free/, /notary-fees-by-state/, /online/, /open/]
+related: [/free/, /free/chase-notary/, /notary-fees-by-state/, /online/, /open/]
 ---
 **Yes, for customers, at the financial centers that have a notary.** Bank of America's notary page says notary services are "available at no cost in many of our financial centers" and answers "Is there a fee for notary services?" with "No. Bank of America does not charge a fee for notary services" ([Bank of America notary services](https://www.bankofamerica.com/signature-services/notary/)). Its financial center FAQ is narrower: notary services "are available at some financial centers and are provided to Bank of America customers at no charge for most types of transactions" ([Financial center FAQs](https://www.bankofamerica.com/help/financial-center-faqs/)). So not every branch has a notary, and the free service is described as a customer service.
 
@@ -55,6 +55,7 @@ The bank's 2019 notary handout also says a notary "has the right to decline" if 
 ## If Bank of America can't help
 
 - Check your state's legal maximum in the [notary fees by state](/notary-fees-by-state/) table so you know what a paid notary may charge.
+- Compare [what Chase publishes about its notary service](/free/chase-notary/) (much less than Bank of America).
 - See [free notaries](/free/) for the few cases where state law requires a free notarization.
 - For evenings and weekends, see [open-now notaries](/open/).
 
