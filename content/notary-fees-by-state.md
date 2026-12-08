@@ -16,7 +16,7 @@ This is the most a notary may charge for the notarial act itself, by state. A no
 - **$5:** Delaware, D.C., Hawaii (per signer), Idaho, Illinois, Mississippi, Missouri, Nebraska (acknowledgment), New Mexico, North Dakota, Ohio (not online), Oklahoma, South Carolina, Wisconsin (per document).
 - **$8:** Maryland.
 - **$10:** Alabama, Arizona, Connecticut (since July 1, 2026), Florida, Indiana, Michigan, Montana, New Hampshire, North Carolina, Oregon, Texas (first signature), Utah, Virginia, West Virginia, Wyoming.
-- **$15:** California, Colorado, Nevada (first signature), Washington.
+- **$15:** California (rising to $20 on January 1, 2027 under [AB 1597](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1597)), Colorado, Nevada (first signature), Washington.
 - **$25:** Rhode Island (per document).
 - **Tiered or special schedules:** New Jersey ($2.50, with $15 and $25 real-estate tiers), Pennsylvania ($5 plus $2 per additional name), Minnesota (see note below).
 - **No statutory dollar cap:** Alaska, Arkansas, Iowa, Kansas, Kentucky, Louisiana, Maine, Massachusetts (ordinary acts), South Dakota, Tennessee. Several of these require the notary to disclose the fee first. Vermont is **unverified**.
@@ -30,7 +30,7 @@ This is the most a notary may charge for the notarial act itself, by state. A no
 - **Maximum fee** means the legal ceiling for the notarial act, in person, per the cited source. Wording such as "per signature" or "per document" matters: a document with three signers can cost three times a per-signature fee.
 - **Travel, mileage and technology fees** are often allowed in addition to the capped fee, usually only if agreed in advance. See [open-now notaries](/open/) for examples.
 - **Remote online** figures come from the National Notary Association chart (updated {{nna_updated}}) and are shown for convenience. They were not each checked against state law. See [online notarization](/online/) for the remote figures we did confirm.
-- **Free by law** in a few narrow cases such as voting materials. See [free notaries](/free/). Some banks also notarize free for their own customers as a business policy, for example [Bank of America](/free/bank-of-america-notary/); others, like [Chase](/free/chase-notary/), don't publish a price.
+- **Free by law** in a few narrow cases such as voting materials. See [free notaries](/free/). Some banks also notarize free for their own customers as a business policy, for example [Bank of America](/free/bank-of-america-notary/); others, like [Chase](/free/chase-notary/) and [Wells Fargo](/free/wells-fargo-notary/), don't publish a price.
 
 ## Status labels
 

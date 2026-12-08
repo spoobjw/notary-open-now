@@ -47,7 +47,7 @@ A notary checks identity and watches you sign. As Chase's article puts it, "When
 ## If Chase can't help
 
 - Look up the legal maximum a paid notary may charge in your state in the [notary fees by state](/notary-fees-by-state/) table.
-- Compare with [Bank of America](/free/bank-of-america-notary/), which does publish a free-for-customers notary policy.
+- Compare with [Bank of America](/free/bank-of-america-notary/), which does publish a free-for-customers notary policy, or [Wells Fargo](/free/wells-fargo-notary/), which also lists no notary price.
 - See [free notaries](/free/) for the few notarizations that state law says must be free.
 - For evenings and weekends, see [open-now notaries](/open/).
 
