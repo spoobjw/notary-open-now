@@ -1,0 +1,8 @@
+# Wells Fargo notary research (2026-12-07)
+Raw fetches kept off-repo at /workspace/notary-research-scratch/wf-2026-12-07 (box only).
+- https://locations.wellsfargo.com/ FAQ (answers are in the page's embedded JSON): "Many locations offer notary services. Use the locator filters to confirm availability at select locations and bring a valid photo ID and required documents. We encourage you to call the location in advance to meet with a notary." Walk-in answer: "Most Wells Fargo branches accept walk-ins for everyday transactions. You can also schedule an appointment online or within the Wells Fargo Mobile® app to meet with a banker ... for specialized services such as notary or wire transfer." Branch-vs-app answer: "access a notary".
+- https://www.wellsfargo.com/help/make-an-appointment-faqs/ : three notary bullets (wait to sign/date; bring all pages; all signers present with valid ID); same-day "two hours prior"; "up to four weeks in advance"; form asks "if you are an existing Wells Fargo customer".
+- https://appointments.wellsfargo.com/maa/appointment/ : app strings include a "Notary" filter and "This location does not have a notary at this time."
+- Consumer Account Fee and Information Schedule (CNS2013), effective July 28, 2026: no "notar" match. Deposit Account Agreement (CCB2018C) eff. 7/28/2026: no notary fee.
+- Not found on wellsfargo.com: notary price, non-customer rule, notary hours, remote online notarization, witness policy. Per-branch locator pages (wellsfargo.com/locator/bank/...) returned 404 to curl.
+- CA AB 1597 (Stats. 2026 ch. 39, approved 6/30/2026): Gov. Code 8211 to $20 per signature / $20 jurat, effective 2027-01-01 (leginfo bill text read via fetch; curl 403).
