@@ -6,7 +6,7 @@ type: hub
 hub: states
 last_checked: 2026-12-05
 ---
-Each state sets its own notary fee rules. The [full comparison table](/notary-fees-by-state/) has the maximum fee, what the source says, a citation and links for every state and D.C. Jump straight to one:
+Each state sets its own notary fee rules. The [full comparison table](/notary-fees-by-state/) has the maximum fee, what the source says, a citation and links for every state and D.C. For California, which raises its cap from $15 to $20 on January 1, 2027, see the [California notary fees guide](/states/california-notary-fees/). Jump straight to one:
 
 {{state_index}}
 
