@@ -6,7 +6,7 @@ type: hub
 hub: open
 last_checked: 2026-12-05
 ---
-We do not yet publish live opening hours, because hours change often and an out-of-date list wastes your trip. Until we can verify listings, use this checklist.
+We do not yet publish live opening hours, because hours change often and an out-of-date list wastes your trip. Until we can verify listings, use this checklist. Going during Christmas or New Year's week? See [how to check notary holiday hours](/open/notary-holiday-hours/): banks close December 25 and January 1, and hours on the eves vary by location.
 
 ## Before you drive
 

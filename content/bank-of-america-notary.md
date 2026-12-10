@@ -49,7 +49,7 @@ The bank's 2019 notary handout also says a notary "has the right to decline" if 
 ## Not confirmed
 
 - **Non-customers:** Bank of America's pages describe the free service as being for customers. We found no first-party statement on whether non-customers can get a notarization, or at what price. **Unverified**: call the branch.
-- **Hours and weekends:** we found no first-party page listing notary hours. Notary availability by branch and day is **unverified**. Check the [locator](https://locators.bankofamerica.com/) and call ahead.
+- **Hours and weekends:** we found no first-party page listing notary hours. Notary availability by branch and day is **unverified**. Check the [locator](https://locators.bankofamerica.com/) and call ahead. For Christmas and New Year's week, see [notary holiday hours](/open/notary-holiday-hours/).
 - **Online notarization:** we found no Bank of America page offering remote online notarization to consumers (**unverified**). For online options and state rules, see [online notarization](/online/).
 
 ## If Bank of America can't help
