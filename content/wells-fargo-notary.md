@@ -51,6 +51,6 @@ A notary checks identity and watches you sign. If you aren't sure what kind of n
 - Look up the legal maximum a paid notary may charge in your state in the [notary fees by state](/notary-fees-by-state/) table.
 - Compare with [Bank of America](/free/bank-of-america-notary/), which does publish a free-for-customers notary policy, and [Chase](/free/chase-notary/), which, like Wells Fargo, doesn't publish a price.
 - See [free notaries](/free/) for the few notarizations that state law says must be free.
-- For evenings and weekends, see [open-now notaries](/open/).
+- For evenings and weekends, see [open-now notaries](/open/). Around Christmas and New Year's, see [notary holiday hours](/open/notary-holiday-hours/); Wells Fargo says some branches may have reduced hours on Christmas Eve.
 
 *Sources read on 2026-12-07. Bank policies change; Wells Fargo's own pages and your branch are the final word. We are not affiliated with Wells Fargo, and this page has no affiliate links.*
