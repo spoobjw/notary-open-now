@@ -19,3 +19,16 @@ Raw downloads in research/src/chase/ (gitignored). Read on 2026-12-06:
 - https://www.chase.com/personal/banking/education/basics/what-are-notary-services : generic ("banks may provide them for free to their account holders"; "availability can differ by location"; ID varies by state; signing beforehand "may make it invalid").
 - https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf (effective 11/15/2026): no notary line in fee schedule. Deposit account agreement PDF: 0 mentions of "notar".
 - Old guessed URLs chase.com/personal/branch-services/notary etc. are 404; Chase has no notary FAQ page. Cross-check: usanotary.net and erranddesk.com (Oct-Nov 2026) reach the same conclusion (no published price/eligibility).
+
+## 2026-12-09 Holiday hours (/open/notary-holiday-hours/)
+Raw downloads in research/src/holiday/ (gitignored). Read on 2026-12-09:
+- federalreserve.gov/aboutthefed/k8.htm: Christmas Day Dec 25 (2026), New Year's Day Jan 1 (2027); Dec 24/31 not listed. Last update July 8, 2026.
+- Chase cco_la_holidays.pdf: "generally closed" Jan 1 and Dec 25 in 2026/2027; Columbus Day branches open.
+- wellsfargo.com/help/locations/: closed list incl. Christmas Day, New Year's Day; "some locations may have reduced hours around the holidays (for example: Christmas Eve)"; locator > "Services and Information".
+- bankofamerica.com/help/financial-center-faqs/: holiday list still headed "2024" (stale on BofA's side) incl. Jan 1 and Dec 25.
+- ups.com holiday-shipping-schedule (WebFetch; the PDF returns a 30-byte bot stub to curl): Dec 24 "The UPS Store locations are open"; Dec 25, Dec 31, Jan 1 "may be closed. Check with your local store".
+- theupsstore.com/store-services/notary-services: participating locations; many don't do I-9 or wills; online appointments at 3,900+ locations; witnesses not at all stores.
+- FedEx 2026_Holiday_Operations_Schedule.pdf: FedEx Office Dec 24 "Modified Hours", Dec 25 Closed, Dec 26 Open, Dec 31 "Modified Hours"; winter PDF: Dec 25 and Jan 1 "All locations and operations are unavailable".
+- office.fedex.com/default/online-notary: online only ("Documents can only be notarized online on your own device"); 24/7/365; $25 single doc, $15 extra seal, $15 witness; SSN needed; not for use outside U.S.
+- notarize.com: "24/7 access", "$25 for first notary seal". onenotary.com FAQ: "$25 USD" single doc one seal; "24/7 On-Demand Notaries".
+Cross-check: usbankingholidays.com and bluenotary.us (Oct 2026) agree on Fed holidays and bank closures; neither used as a source.
