@@ -6,7 +6,7 @@ type: hub
 hub: free
 last_checked: 2026-12-05
 ---
-No state guarantees a free notary to everyone. Notaries in most states may charge up to a legal maximum, and many may charge less or nothing. Whether a bank, library, employer or shop does it for free is their own policy and can vary by branch, so call first and ask what is needed (account, ID, appointment). For examples, see what [Bank of America says about its free notary service](/free/bank-of-america-notary/) what [Chase does and doesn't publish](/free/chase-notary/), and what [Wells Fargo says about notary service at its branches](/free/wells-fargo-notary/).
+No state guarantees a free notary to everyone. Notaries in most states may charge up to a legal maximum, and many may charge less or nothing. Whether a bank, library, employer or shop does it for free is their own policy and can vary by branch, so call first and ask what is needed (account, ID, appointment). For examples, see what [Bank of America says about its free notary service](/free/bank-of-america-notary/), what [Chase does and doesn't publish](/free/chase-notary/), what [Wells Fargo says about notary service at its branches](/free/wells-fargo-notary/), and what [U.S. Bank says about notary service at its branches](/free/us-bank-notary/).
 
 ## Notarizations that state law says must be free
 

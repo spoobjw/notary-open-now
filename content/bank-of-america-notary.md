@@ -55,7 +55,7 @@ The bank's 2019 notary handout also says a notary "has the right to decline" if 
 ## If Bank of America can't help
 
 - Check your state's legal maximum in the [notary fees by state](/notary-fees-by-state/) table so you know what a paid notary may charge.
-- Compare [what Chase publishes about its notary service](/free/chase-notary/) (much less than Bank of America), and [what Wells Fargo publishes](/free/wells-fargo-notary/) (also no price).
+- Compare [what Chase publishes about its notary service](/free/chase-notary/) (much less than Bank of America), [what Wells Fargo publishes](/free/wells-fargo-notary/) (also no price), and [what U.S. Bank publishes](/free/us-bank-notary/) (no price either).
 - See [free notaries](/free/) for the few cases where state law requires a free notarization.
 - For evenings and weekends, see [open-now notaries](/open/).
 
