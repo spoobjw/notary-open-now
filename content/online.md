@@ -24,6 +24,8 @@ The last column of the [main fee table](/notary-fees-by-state/) lists remote fig
 
 Platforms often add their own service or technology charges on top of the notary's fee, and some states regulate that separately. Compare the all-in price before you start a session.
 
+Example of a published retail price: [FedEx Office's online notary service](/open/fedex-office-notary/) (with Notarize) lists $25 for one document, $15 per additional seal and $15 per witness, and it does not take documents for use outside the U.S.
+
 ## Guides on this topic
 
 {{pages:online}}

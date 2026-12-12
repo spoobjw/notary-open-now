@@ -43,7 +43,7 @@ On notary service itself, The UPS Store says its notary service is "available at
 
 FedEx's 2026 holiday schedule shows FedEx Office with "Modified Hours" on December 24 and December 31, and closed on December 25. Its winter schedule says FedEx Office locations "will have modified hours the day before the holiday, with some locations closing early," that on December 25 and January 1 "All locations and operations are unavailable," and to contact your local store via [local.fedex.com/en/fxo-only](https://local.fedex.com/en/fxo-only) ([FedEx 2026 schedule, PDF](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_Holiday_Operations_Schedule.pdf); [winter schedule, PDF](https://www.fedex.com/content/dam/fedex/us-united-states/services/2026_winter_holiday_operations_schedule.pdf)).
 
-Note that FedEx Office does not notarize in the store. Its FAQ says: "Documents can only be notarized online on your own device with audio and visual capabilities; however, a FedEx Office location can help you before and after your online notary session" (scanning and printing) ([FedEx Office Online Notary](https://www.office.fedex.com/default/online-notary)).
+Note that FedEx Office does not notarize in the store. Its FAQ says: "Documents can only be notarized online on your own device with audio and visual capabilities; however, a FedEx Office location can help you before and after your online notary session" (scanning and printing) ([FedEx Office Online Notary](https://www.office.fedex.com/default/online-notary)). For FedEx Office's online notary price, ID rules and limits, see [does FedEx Office notarize?](/open/fedex-office-notary/).
 
 ## If everything near you is closed: online notarization
 
