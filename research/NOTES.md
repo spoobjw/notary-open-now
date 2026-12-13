@@ -32,3 +32,10 @@ Raw downloads in research/src/holiday/ (gitignored). Read on 2026-12-09:
 - office.fedex.com/default/online-notary: online only ("Documents can only be notarized online on your own device"); 24/7/365; $25 single doc, $15 extra seal, $15 witness; SSN needed; not for use outside U.S.
 - notarize.com: "24/7 access", "$25 for first notary seal". onenotary.com FAQ: "$25 USD" single doc one seal; "24/7 On-Demand Notaries".
 Cross-check: usbankingholidays.com and bluenotary.us (Oct 2026) agree on Fed holidays and bank closures; neither used as a source.
+
+## 2026-12-12 UPS Store (/free/ups-store-notary/)
+Raw downloads in research/src/ups/ (gitignored; curl, read 2026-12-12):
+- theupsstore.com/store-services/notary-services (old guesses /print/notary, /notary, /tools/notary-services redirect to page-not-found): participating locations; footer "independently owned and operated by franchisees"; notary is franchisee's employee; "Products, services, prices, and hours of operation may vary by location"; photo ID; many don't do I-9/wills; witnesses not at all stores; online scheduling 3,900+ locations; 5,600+ stores.
+- Store notary pages (locations.theupsstore.com/<st>/<city>/<addr>/notary): North Oaks MN $5.00/stamp, $2.00/witness; Austin TX 1108 Lavaca $6.00/stamp, notary M-F 8-5:30, Sat 9-2, no staff witnesses; Morehead City NC $10.00/stamp, $2.00/witness, M-F 10-5; Chicago IL 47 W Polk "Stamps - $5 Signature - $1"; Salem MA "$17.95 per stamp and seal, $22.95 per certified copy". Prices sit in "View Pricing" block (separate "$" and amount nodes).
+- 5 ILCS 312/3-104(e) itemized receipts: ilga.gov 500 to WebFetch/curl; text from search-tool quote of ilga.gov + Justia + FindLaw (identical). 14 Ill. Adm. Code 176.540 via Cornell LII (fee disclosure before act).
+- Scan 2026-12-12: X searches (2 calls) and Reddit web search (2) found nothing new/urgent.
