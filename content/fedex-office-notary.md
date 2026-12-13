@@ -62,6 +62,7 @@ We can't tell you whether a remotely notarized document will be accepted. **Ask 
 ## If you need an in-person notary instead
 
 - **Banks:** some publish a notary policy. [Bank of America](/free/bank-of-america-notary/) says notary service is free for customers at many of its financial centers; [Chase](/free/chase-notary/), [Wells Fargo](/free/wells-fargo-notary/) and [U.S. Bank](/free/us-bank-notary/) don't publish a price. See [free notaries](/free/) for the acts state law says must be free.
+- **The UPS Store:** many franchise stores have a notary in the store, with prices set by each store. See [UPS Store notary](/free/ups-store-notary/).
 - **Price check:** look up the legal maximum a notary may charge per act in your state in the [notary fees by state](/notary-fees-by-state/) table. A mobile notary's travel fee is often separate; see [open-now notaries](/open/).
 - **Holidays:** FedEx Office stores have modified hours on December 24 and 31 and are closed December 25 and January 1, while the online service runs 24/7. See [notary holiday hours](/open/notary-holiday-hours/).
 
