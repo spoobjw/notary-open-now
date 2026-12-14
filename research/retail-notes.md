@@ -1,0 +1,6 @@
+# Retail notary research (2026-12-13) for /open/pharmacy-retail-notary/
+- CVS store page https://www.cvs.com/store-locator/watertown-ma-pharmacies/189-watertown-street-watertown-ma-02472/storeid=1018 (WebFetch; curl 403): "In-store services" list = COVID-19 vaccine, Flu shots, COVID-19 testing, In-store pickup, MinuteClinic, Immunizations, Photo, UPS access point, Pharmacy, Rx delivery, Accepts SNAP, OTC Health Solutions, ATM inside, Pharmacy Care Room. No notary.
+- https://www.cvs.com/content/ups (WebFetch): "1,000s of CVS stores are now UPS ACCESS POINT locations"; "CVS does not have packing services"; UPS services select stores only.
+- Walgreens store locator https://www.walgreens.com/storelocator/find.jsp (curl 200): service filter list has no notary; includes FedEx Pickup & Dropoff, FedEx Returns, Western Union, ATM, Passport Photos, etc. Site search site:walgreens.com notary: no service page.
+- Walmart: walmart.com/cp/walmart-services/1087266, /cp/financial-services/5433, /cp/money-services/1073264, /store/1-rogers-ar all returned "Robot or human?" bot check to curl; WebFetch 403. site:walmart.com notary returned only product listings (notary books/journals). Unverified. Needs browser re-check.
+- Raw HTML in research/src/retail-2026-12-13/ (gitignored).
