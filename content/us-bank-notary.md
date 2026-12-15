@@ -54,6 +54,7 @@ Some transfers of stocks or bonds ask for a medallion signature guarantee instea
 
 - Look up the legal maximum a paid notary may charge in your state in the [notary fees by state](/notary-fees-by-state/) table.
 - Compare with [Bank of America](/free/bank-of-america-notary/), which does publish a free-for-customers notary policy, and [Chase](/free/chase-notary/) and [Wells Fargo](/free/wells-fargo-notary/), which, like U.S. Bank, don't publish a price.
+- If you belong to a credit union, see [credit union notary: what to ask](/free/credit-union-notary/).
 - See [free notaries](/free/) for the few notarizations that state law says must be free.
 - For evenings and weekends, see [open-now notaries](/open/). Around Christmas and New Year's, see [notary holiday hours](/open/notary-holiday-hours/).
 

@@ -67,6 +67,7 @@ The UPS Store notary can't tell you which form you need or whether your document
 ## Other options
 
 - **Banks:** [Bank of America](/free/bank-of-america-notary/) says notary service is free for customers at many of its financial centers; [Chase](/free/chase-notary/), [Wells Fargo](/free/wells-fargo-notary/) and [U.S. Bank](/free/us-bank-notary/) don't publish a price. See [free notaries](/free/).
+- **Credit unions:** many notarize free for members, with their own document rules. See [credit union notary](/free/credit-union-notary/).
 - **FedEx Office:** it doesn't notarize in stores; it sells an online notarization through Notarize starting at $25. See [FedEx Office notary](/open/fedex-office-notary/).
 - **CVS UPS Access Points:** a CVS counter that takes UPS packages is not a UPS Store, and CVS doesn't list notary service. See [Walmart, CVS and Walgreens notary](/open/pharmacy-retail-notary/).
 - **After hours:** see [open-now notaries](/open/) for travel and after-hours fees, or [online notarization](/online/).
