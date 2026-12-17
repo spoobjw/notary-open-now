@@ -67,6 +67,7 @@ Credit unions serve members who share a "field of membership." The NCUA says you
 ## Other options
 
 - **Banks:** [Bank of America](/free/bank-of-america-notary/) says notary service is free for customers at many of its financial centers; [Chase](/free/chase-notary/), [Wells Fargo](/free/wells-fargo-notary/) and [U.S. Bank](/free/us-bank-notary/) don't publish a price.
+- **Public libraries:** some library systems notarize free by appointment, usually for simple documents only. See [library notary](/free/library-notary/).
 - **AAA:** many AAA clubs notarize free or at a discount for members; rules differ by club. See [AAA notary](/free/aaa-notary/).
 - **The UPS Store:** participating stores notarize for a price set by each store. See [UPS Store notary](/free/ups-store-notary/).
 - **After hours:** see [open-now notaries](/open/) and [notary holiday hours](/open/notary-holiday-hours/), or [online notarization](/online/).

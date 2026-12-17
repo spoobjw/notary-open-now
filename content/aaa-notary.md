@@ -62,6 +62,7 @@ The AAA notary can't tell you which form or certificate you need or whether your
 ## Other options
 
 - **Credit unions and banks:** see [credit union notary](/free/credit-union-notary/), [Bank of America](/free/bank-of-america-notary/), [Wells Fargo](/free/wells-fargo-notary/) and [U.S. Bank](/free/us-bank-notary/).
+- **Public libraries:** some libraries notarize free by appointment for simple documents; see [library notary](/free/library-notary/).
 - **The UPS Store:** participating stores notarize for a price set by each store. See [UPS Store notary](/free/ups-store-notary/).
 - **After hours or no branch nearby:** see [open-now notaries](/open/), [notary holiday hours](/open/notary-holiday-hours/) and [online notarization](/online/).
 
