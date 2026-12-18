@@ -18,6 +18,7 @@ Remote online notarization (RON) lets a commissioned notary perform a notarial a
 | Maryland | Up to $30 (remote act) | [Maryland](/notary-fees-by-state/#md) |
 | New Hampshire | $25 per act | [New Hampshire](/notary-fees-by-state/#nh) |
 | Rhode Island | Up to $25 per document | [Rhode Island](/notary-fees-by-state/#ri) |
+| Texas | Up to $25 + regular act fee (Tex. Gov't Code § 406.111) | [Texas notary fees](/states/texas-notary-fees/) |
 | Washington | $25 per remote act | [Washington](/notary-fees-by-state/#wa) |
 
 The last column of the [main fee table](/notary-fees-by-state/) lists remote figures from the National Notary Association's chart for every state. Treat those as secondary and check the state source linked in each row.
