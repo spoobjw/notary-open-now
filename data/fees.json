@@ -171,14 +171,22 @@
       "abbr": "FL",
       "name": "Florida",
       "fee": "$10 per act",
-      "detail": "Fee may not exceed $10 for any one notarial act (with exceptions such as online notarization under s. 117.045).",
+      "detail": "Fee may not exceed $10 for any one notarial act (except marriages under s. 117.045, up to $30, and online notarization under s. 117.275, up to $25). Witnessing a vote-by-mail ballot must be free (s. 117.05(2)(b)).",
       "cite": "Fla. Stat. § 117.05(2)(a)",
-      "remote": "$25",
+      "remote": "$25 per act (Fla. Stat. § 117.275; RON platform fees separate)",
       "status": "verified",
       "sources": [
         [
-          "Fla. Stat. § 117.05",
-          "https://www.flsenate.gov/Laws/Statutes/2025/117.05"
+          "Fla. Stat. § 117.05 (2026)",
+          "https://www.flsenate.gov/Laws/Statutes/2026/117.05"
+        ],
+        [
+          "Fla. Stat. § 117.275 (2026)",
+          "https://www.flsenate.gov/Laws/Statutes/2026/117.275"
+        ],
+        [
+          "Fla. Stat. § 117.045 (2026)",
+          "https://www.flsenate.gov/Laws/Statutes/2026/117.045"
         ]
       ],
       "note": ""

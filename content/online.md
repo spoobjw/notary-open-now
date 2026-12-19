@@ -4,7 +4,7 @@ description: Remote online notarization basics and the state fee limits we have 
 path: /online/
 type: hub
 hub: online
-last_checked: 2026-12-05
+last_checked: 2026-12-18
 ---
 Remote online notarization (RON) lets a commissioned notary perform a notarial act over live audio-video instead of in person. Not every state allows it, rules differ, and some offices or agencies may not accept remotely notarized documents. Ask the party that requires your document whether it accepts them.
 
@@ -14,6 +14,7 @@ Remote online notarization (RON) lets a commissioned notary perform a notarial a
 | --- | --- | --- |
 | Arizona | Same $10 maximum as in person | [State fees](/notary-fees-by-state/#az) |
 | Delaware | Up to $25 (electronic record) | [Delaware](/notary-fees-by-state/#de) |
+| Florida | Up to $25 per online act (Fla. Stat. § 117.275; RON platform fees separate) | [Florida notary fees](/states/florida-notary-fees/) |
 | Illinois | Up to $25 (electronic) | [Illinois](/notary-fees-by-state/#il) |
 | Maryland | Up to $30 (remote act) | [Maryland](/notary-fees-by-state/#md) |
 | New Hampshire | $25 per act | [New Hampshire](/notary-fees-by-state/#nh) |
