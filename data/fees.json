@@ -573,15 +573,23 @@
       "fee": "$2 per person",
       "detail": "$2 for an acknowledgment or proof by one person and $2 for each additional person; $2 per oath. Electronic fees are set by regulation.",
       "cite": "N.Y. Exec. Law § 136",
-      "remote": "$25 (per NNA)",
+      "remote": "$25 (19 NYCRR § 182.11(g))",
       "status": "verified",
       "sources": [
         [
           "N.Y. Exec. Law § 136",
           "https://www.nysenate.gov/legislation/laws/EXC/136"
+        ],
+        [
+          "19 NYCRR § 182.11(g)",
+          "https://www.law.cornell.edu/regulations/new-york/19-NYCRR-182.11"
+        ],
+        [
+          "NY DOS Notary FAQs",
+          "https://dos.ny.gov/notary-public-frequently-asked-questions"
         ]
       ],
-      "note": "Statute text read via the public.law mirror; link goes to the Senate's official page."
+      "note": "Statute text read directly on nysenate.gov; $25 electronic cap (inclusive of notary's costs) verified in 19 NYCRR § 182.11(g) and NY DOS FAQs on 2026-12-19."
     },
     {
       "abbr": "NC",
