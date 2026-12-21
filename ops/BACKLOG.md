@@ -20,7 +20,7 @@ Rule: every page must be verifiable from official or first-party sources. Busine
 | 13 | done 2026-12-17 | Notary fee Texas: $10 + $1, SOS schedule | /states/texas-notary-fees/ | Gov't Code 406.024, 406.111, Ch. 603, SOS pages | Shipped 2026-12-17. Verified § 406.024 ($10/$1 + 5-yr CPI rule), § 406.111 ($25+ RON cap), Ch. 603 posting/itemization/4x penalty, SOSPortal complaint process |
 | 14 | done 2026-12-18 | Notary fee Florida | /states/florida-notary-fees/ | Fla. Stat. 117.05, 117.045, 117.275, 117.255, 117.01, 28.24 | Shipped 2026-12-18 at /states/florida-notary-fees/; also fixed stale s. 117.045 online-notary citation in data/fees.json |
 | 15 | done 2026-12-19 | Notary fee New York ($2) and why you may pay more | /states/new-york-notary-fees/ | Exec. Law 136; DOS notary page | Explain per-person unit; travel/convenience separate |
-| 16 | todo | Notary fee Pennsylvania | /states/pennsylvania-notary-fees/ | 4 Pa. Code 167.3, DOS fee page | |
+| 16 | done 2026-12-20 | Notary fee Pennsylvania | /states/pennsylvania-notary-fees/ | 4 Pa. Code 167.3, 57 Pa.C.S. 329.1, 51 Pa.C.S. 9101, DOS fee/receipts/complaint pages | Shipped 2026-12-20 |
 | 17 | todo | Notary fee Illinois (and itemized receipt rule) | /states/illinois-notary-fees/ | 5 ILCS 312/3-104 | |
 | 18 | todo | Notary fee Ohio (online vs in person) | /states/ohio-notary-fees/ | R.C. 147.08 | |
 | 19 | todo | Notary fee Georgia ($2) | /states/georgia-notary-fees/ | OCGA 45-17-11 | |

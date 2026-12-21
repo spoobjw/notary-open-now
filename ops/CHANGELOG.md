@@ -1,6 +1,7 @@
 # CHANGELOG
 One line per shipped page. Format: `YYYY-MM-DD | /path/ | title | note`
 
+2026-12-20 | /states/pennsylvania-notary-fees/ | Pennsylvania notary fees: $5 in person, +$20 online | Verified against 57 Pa.C.S. § 329.1, 4 Pa. Code § 167.3 (eff. Mar 28, 2026), 51 Pa.C.S. § 9101, and PA DOS fees/receipts/complaint pages; linked from /states/, /notary-fees-by-state/, and /online/.
 2026-12-05 | / | Home | Initial site: home, hubs (/free/, /open/, /online/, /states/), /about/, /affiliate-disclosure/, /privacy/, sitemap.xml, robots.txt
 2026-12-05 | /notary-fees-by-state/ | Maximum notary fees in all 50 states (+DC) | First content page. 51 rows: 49 verified, 1 partly verified (MN), 1 unverified (VT)
 2026-12-05 | /about/, /privacy/, /affiliate-disclosure/ | Contact email | Public contact set to notaryopennow@agentmail.to on about, privacy, disclosure, and footer. No new article.
