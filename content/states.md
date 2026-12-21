@@ -4,9 +4,9 @@ description: Jump to any state's maximum notary fee and sources, covering all 50
 path: /states/
 type: hub
 hub: states
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 ---
-Each state sets its own notary fee rules. The [full comparison table](/notary-fees-by-state/) has the maximum fee, what the source says, a citation and links for every state and D.C. For California, which raises its cap from $15 to $20 on January 1, 2027, see the [California notary fees guide](/states/california-notary-fees/); for Texas's $10 + $1 schedule and $25 online cap, see the [Texas notary fees guide](/states/texas-notary-fees/); for Florida's $10 in-person, $25 online, and $30 marriage caps, see the [Florida notary fees guide](/states/florida-notary-fees/); for New York's $2 in-person and $25 online caps, see the [New York notary fees guide](/states/new-york-notary-fees/). Jump straight to one:
+Each state sets its own notary fee rules. The [full comparison table](/notary-fees-by-state/) has the maximum fee, what the source says, a citation and links for every state and D.C. For California, which raises its cap from $15 to $20 on January 1, 2027, see the [California notary fees guide](/states/california-notary-fees/); for Texas's $10 + $1 schedule and $25 online cap, see the [Texas notary fees guide](/states/texas-notary-fees/); for Florida's $10 in-person, $25 online, and $30 marriage caps, see the [Florida notary fees guide](/states/florida-notary-fees/); for New York's $2 in-person and $25 online caps, see the [New York notary fees guide](/states/new-york-notary-fees/); for Pennsylvania's $5 + $2 schedule, +$20 online cap, and mandatory itemized receipt rule, see the [Pennsylvania notary fees guide](/states/pennsylvania-notary-fees/). Jump straight to one:
 
 {{state_index}}
 
