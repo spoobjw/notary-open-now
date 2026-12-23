@@ -627,9 +627,9 @@
       "abbr": "OH",
       "name": "Ohio",
       "fee": "$5 per act (not online)",
-      "detail": "Up to $5 for a notarial act that is not an online notarization; online notarizations have their own fee and a technology fee of up to $10.",
+      "detail": "Up to $5 for a notarial act that is not an online notarization (not calculated per signature); online notarizations up to $30 plus a technology fee up to $10 per session.",
       "cite": "Ohio Rev. Code § 147.08",
-      "remote": "$30 + up to $10 technology fee (per NNA)",
+      "remote": "$30 per online act + up to $10 technology fee per session",
       "status": "verified",
       "sources": [
         [

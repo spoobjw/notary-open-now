@@ -13,7 +13,7 @@ This is the most a notary may charge for the notarial act itself, by state. A no
 ## At a glance
 
 - **$2:** Georgia, and New York (per person).
-- **$5:** Delaware, D.C., Hawaii (per signer), Idaho, [Illinois](/states/illinois-notary-fees/), Mississippi, Missouri, Nebraska (acknowledgment), New Mexico, North Dakota, Ohio (not online), Oklahoma, South Carolina, Wisconsin (per document).
+- **$5:** Delaware, D.C., Hawaii (per signer), Idaho, [Illinois](/states/illinois-notary-fees/), Mississippi, Missouri, Nebraska (acknowledgment), New Mexico, North Dakota, [Ohio](/states/ohio-notary-fees/) (not online), Oklahoma, South Carolina, Wisconsin (per document).
 - **$8:** Maryland.
 - **$10:** Alabama, Arizona, Connecticut (since July 1, 2026), Florida, Indiana, Michigan, Montana, New Hampshire, North Carolina, Oregon, [Texas](/states/texas-notary-fees/) (first signature; $1 each additional), Utah, Virginia, West Virginia, Wyoming.
 - **$15:** California (rising to $20 on January 1, 2027 under [AB 1597](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1597); see the [California notary fees guide](/states/california-notary-fees/)), Colorado, Nevada (first signature), Washington.
