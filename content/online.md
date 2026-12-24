@@ -4,7 +4,7 @@ description: Remote online notarization basics and the state fee limits we have 
 path: /online/
 type: hub
 hub: online
-last_checked: 2026-12-22
+last_checked: 2026-12-23
 ---
 Remote online notarization (RON) lets a commissioned notary perform a notarial act over live audio-video instead of in person. Not every state allows it, rules differ, and some offices or agencies may not accept remotely notarized documents. Ask the party that requires your document whether it accepts them.
 
@@ -19,14 +19,13 @@ Remote online notarization (RON) lets a commissioned notary perform a notarial a
 | Maryland | Up to $30 (remote act) | [Maryland](/notary-fees-by-state/#md) |
 | New Hampshire | $25 per act | [New Hampshire](/notary-fees-by-state/#nh) |
 | New York | Up to $25 per electronic act (19 NYCRR § 182.11(g), inclusive of notary's costs; $2 to paper out) | [New York notary fees](/states/new-york-notary-fees/) |
-| Ohio | Up to $30 per online act + up to | New York | Up to $25 per electronic act (19 NYCRR § 182.11(g), inclusive of notary's costs; $2 to paper out) | [New York notary fees](/states/new-york-notary-fees/) |
-0 technology fee per session (R.C. 147.08; not per signature) | [Ohio notary fees](/states/ohio-notary-fees/) |
+| Ohio | Up to $30 per online act + up to $10 technology fee per session (R.C. 147.08; not per signature) | [Ohio notary fees](/states/ohio-notary-fees/) |
 | Pennsylvania | Up to $20 + regular act fee (4 Pa. Code § 167.3(b); $25 total for a single-signer $5 act) | [Pennsylvania notary fees](/states/pennsylvania-notary-fees/) |
 | Rhode Island | Up to $25 per document | [Rhode Island](/notary-fees-by-state/#ri) |
 | Texas | Up to $25 + regular act fee (Tex. Gov't Code § 406.111) | [Texas notary fees](/states/texas-notary-fees/) |
 | Washington | $25 per remote act | [Washington](/notary-fees-by-state/#wa) |
 
-The last column of the [main fee table](/notary-fees-by-state/) lists remote figures from the National Notary Association's chart for every state. Treat those as secondary and check the state source linked in each row.
+Some states do not authorize their own notaries to perform remote online notarizations—for example, [Georgia](/states/georgia-notary-fees/) (where 2025–2026 RON bill HB 289 did not pass). The last column of the [main fee table](/notary-fees-by-state/) lists remote figures from the National Notary Association's chart for every state. Treat those as secondary and check the state source linked in each row.
 
 Platforms often add their own service or technology charges on top of the notary's fee, and some states regulate that separately. Compare the all-in price before you start a session.
 
