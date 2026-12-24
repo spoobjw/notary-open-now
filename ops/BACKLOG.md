@@ -23,7 +23,7 @@ Rule: every page must be verifiable from official or first-party sources. Busine
 | 16 | done 2026-12-20 | Notary fee Pennsylvania | /states/pennsylvania-notary-fees/ | 4 Pa. Code 167.3, 57 Pa.C.S. 329.1, 51 Pa.C.S. 9101, DOS fee/receipts/complaint pages | Shipped 2026-12-20 |
 | 17 | done 2026-12-21 | Notary fee Illinois (and itemized receipt rule) | /states/illinois-notary-fees/ | 5 ILCS 312/3-104 | Verified 5 ILCS 312/3-104 (incl. P.A. 104-83 free Homeless Status Certification form eff. Jan 1, 2026), 3-102(k) sunset, 3-103, 6-102.5, 14 Ill. Adm. Code 176.540 & 176.970 |
 | 18 | done 2026-12-22 | Notary fee Ohio (online vs in person) | /states/ohio-notary-fees/ | R.C. 147.08 | Shipped 2026-12-22 at /states/ohio-notary-fees/ (R.C. 147.08 eff. 2025-04-03, 147.011, 147.60, 147.542, 147.141, 147.032, OAC 111:6-1, Ohio SOS complaints) |
-| 19 | todo | Notary fee Georgia ($2) | /states/georgia-notary-fees/ | OCGA 45-17-11 | |
+| 19 | done 2026-12-23 | Notary fee Georgia ($2) | /states/georgia-notary-fees/ | OCGA 45-17-11 | Shipped 2026-12-23; also fixed mangled Ohio row in /online/ |
 | 20 | todo | Notary fee North Carolina | /states/north-carolina-notary-fees/ | G.S. 10B-31 | |
 | 21 | todo | Notary fee Michigan | /states/michigan-notary-fees/ | MCL 55.285 | |
 | 22 | todo | States with no notary fee cap (and what the law still requires) | /states/no-fee-cap-states/ | AK, AR, IA, KS, KY, LA, ME, MA, SD, TN, VT sources | Resolve Vermont's unverified status first |
