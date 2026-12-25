@@ -595,14 +595,22 @@
       "abbr": "NC",
       "name": "North Carolina",
       "fee": "$10 per signature",
-      "detail": "$10 per notarized principal signature for acknowledgments, jurats and verifications; $10 for an oath without a signature.",
+      "detail": "$10 per notarized principal signature for paper acknowledgments, jurats, verifications, proofs, or oaths ($15 electronic); absentee ballots free; actual IRS-rate mileage allowed with prior written agreement.",
       "cite": "N.C.G.S. § 10B-31",
-      "remote": "Remote notarization not yet implemented (per NNA)",
+      "remote": "$25 per signature under G.S. 10B-31(4), but permanent RENA platforms are not yet licensed (EVN extended to July 1, 2027)",
       "status": "verified",
       "sources": [
         [
           "N.C.G.S. § 10B-31",
           "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-31.html"
+        ],
+        [
+          "N.C.G.S. § 10B-30 (free absentee ballots)",
+          "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-30.html"
+        ],
+        [
+          "NC SOS Technology Providers",
+          "https://www.sosnc.gov/divisions/notary/technology_providers"
         ]
       ],
       "note": ""

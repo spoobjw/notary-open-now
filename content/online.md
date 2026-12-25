@@ -4,7 +4,7 @@ description: Remote online notarization basics and the state fee limits we have 
 path: /online/
 type: hub
 hub: online
-last_checked: 2026-12-23
+last_checked: 2026-12-24
 ---
 Remote online notarization (RON) lets a commissioned notary perform a notarial act over live audio-video instead of in person. Not every state allows it, rules differ, and some offices or agencies may not accept remotely notarized documents. Ask the party that requires your document whether it accepts them.
 
@@ -25,7 +25,7 @@ Remote online notarization (RON) lets a commissioned notary perform a notarial a
 | Texas | Up to $25 + regular act fee (Tex. Gov't Code § 406.111) | [Texas notary fees](/states/texas-notary-fees/) |
 | Washington | $25 per remote act | [Washington](/notary-fees-by-state/#wa) |
 
-Some states do not authorize their own notaries to perform remote online notarizations—for example, [Georgia](/states/georgia-notary-fees/) (where 2025–2026 RON bill HB 289 did not pass). The last column of the [main fee table](/notary-fees-by-state/) lists remote figures from the National Notary Association's chart for every state. Treat those as secondary and check the state source linked in each row.
+Some states do not authorize their own notaries to perform remote online notarizations—for example, [Georgia](/states/georgia-notary-fees/) (where 2025–2026 RON bill HB 289 did not pass)—while others such as [North Carolina](/states/north-carolina-notary-fees/) have enacted a $25 statutory cap under RENA but have not yet licensed permanent platforms. The last column of the [main fee table](/notary-fees-by-state/) lists remote figures from the National Notary Association's chart for every state. Treat those as secondary and check the state source linked in each row.
 
 Platforms often add their own service or technology charges on top of the notary's fee, and some states regulate that separately. Compare the all-in price before you start a session.
 
