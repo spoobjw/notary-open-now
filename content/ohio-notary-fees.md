@@ -57,7 +57,7 @@ $5 is a ceiling, not a required price. Before paying a mobile or retail fee, che
 
 - **Your bank or credit union** — many branches notarize for account holders at no charge (see our [free notary guide](/free/) and [credit union notary guide](/free/credit-union-notary/)).
 - **Public libraries** — many Ohio public library systems offer free walk-in or appointment notary service (see our [library notary guide](/free/library-notary/)).
-- **After-hours or weekend needs** — compare local late/weekend options on our [open now hub](/open/) or compare all 50 states on the [notary fees by state table](/notary-fees-by-state/#oh).
+- **After-hours or weekend needs** — compare local late/weekend options on our [open now hub](/open/) compare neighboring [Michigan notary fees](/states/michigan-notary-fees/) ($10 per act), or check all 50 states on the [notary fees by state table](/notary-fees-by-state/#oh).
 
 ## If an Ohio notary overcharges you
 
