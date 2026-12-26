@@ -25,7 +25,7 @@ Rule: every page must be verifiable from official or first-party sources. Busine
 | 18 | done 2026-12-22 | Notary fee Ohio (online vs in person) | /states/ohio-notary-fees/ | R.C. 147.08 | Shipped 2026-12-22 at /states/ohio-notary-fees/ (R.C. 147.08 eff. 2025-04-03, 147.011, 147.60, 147.542, 147.141, 147.032, OAC 111:6-1, Ohio SOS complaints) |
 | 19 | done 2026-12-23 | Notary fee Georgia ($2) | /states/georgia-notary-fees/ | OCGA 45-17-11 | Shipped 2026-12-23; also fixed mangled Ohio row in /online/ |
 | 20 | done 2026-12-24 | Notary fee North Carolina | /states/north-carolina-notary-fees/ | G.S. 10B-31, 10B-30, 10B-32, 10B-25, 10B-60, NC SOS, IRS | Shipped |
-| 21 | todo | Notary fee Michigan | /states/michigan-notary-fees/ | MCL 55.285 | |
+| 21 | done 2026-12-25 | Notary fee Michigan | /states/michigan-notary-fees/ | MCL 55.285 | Verified MCL 55.285(7), (8), (10), 55.286a, 55.286b, 55.291, 55.297, 55.300a, 55.309, MI SOS Notary Manual, and NNA 2026 chart |
 | 22 | todo | States with no notary fee cap (and what the law still requires) | /states/no-fee-cap-states/ | AK, AR, IA, KS, KY, LA, ME, MA, SD, TN, VT sources | Resolve Vermont's unverified status first |
 | 23 | todo | Mobile notary travel fees by state | /open/mobile-notary-travel-fees/ | NV, ID, IN, MD, MI, NM, MO, MT statutes/rules | Extends the table with a travel column |
 | 24 | todo | Remote online notarization fee caps by state | /online/remote-notarization-fees-by-state/ | State RON statutes/rules (read each, not NNA only) | Strong money-page candidate: link-ready for online notary referral |
