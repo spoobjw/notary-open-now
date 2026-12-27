@@ -14,7 +14,7 @@ These are narrow cases we confirmed in the cited statutes or state pages. Detail
 
 - **California:** no fee may be charged to notarize signatures on vote-by-mail ballot envelopes or other voting materials, and none to a U.S. military veteran for a pension or other veteran's benefit application or claim (Gov. Code § 8211). See [California](/notary-fees-by-state/#ca) and our [California notary fees guide](/states/california-notary-fees/), which also covers the $20 cap that starts January 1, 2027.
 - **Oklahoma:** none for notarizing an official absentee-ballot affidavit (49 O.S. § 5). See [Oklahoma](/notary-fees-by-state/#ok).
-- **South Dakota:** none for notarizing a request for an absentee ballot (SDCL 18-1-9). See [South Dakota](/notary-fees-by-state/#sd).
+- **South Dakota:** none for notarizing a request for an absentee ballot (SDCL 18-1-9). See [South Dakota](/notary-fees-by-state/#sd). South Dakota otherwise sets no dollar cap; see [states with no notary fee cap](/states/no-fee-cap-states/).
 - **Illinois:** none for a Department of Driver Services Homeless Status Certification form (5 ILCS 312/3-104). See [Illinois](/notary-fees-by-state/#il).
 - **Government-only notaries:** in Alaska, limited governmental notaries may not charge, and in D.C. government-commissioned notaries may not charge. See [Alaska](/notary-fees-by-state/#ak) and [D.C.](/notary-fees-by-state/#dc).
 
