@@ -24,7 +24,7 @@ In many states the legal cap applies to the notarial act itself, and a mobile no
 - **Indiana:** a reasonable travel fee not above the federal (GSA) travel rates (IC 33-42-14-1). See [Indiana](/notary-fees-by-state/#in).
 - **Maryland:** IRS mileage plus up to $5 for required travel (COMAR 01.02.08.02). See [Maryland](/notary-fees-by-state/#md).
 
-Reports of very high mobile-notary prices usually come from this travel and convenience layer, not from the capped notarial fee. Check the state row in the [fee table](/notary-fees-by-state/) before agreeing to a price.
+For the travel-fee rules we verified state by state, see [mobile notary travel fees by state](/open/mobile-notary-travel-fees/). Reports of very high mobile-notary prices usually come from this travel and convenience layer, not from the capped notarial fee. Check the state row in the [fee table](/notary-fees-by-state/) before agreeing to a price.
 
 ## Guides on this topic
 

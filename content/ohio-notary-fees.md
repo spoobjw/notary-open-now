@@ -41,7 +41,7 @@ For how Ohio compares with other states' remote caps, see our [online notarizati
 
 ## Travel fees and retail locations
 
-- **Mobile notary travel fees:** Under [R.C. 147.08(D)(1)](https://codes.ohio.gov/ohio-revised-code/section-147.08), a notary may charge a **"reasonable travel fee"** in addition to the notarial act fee, **only if agreed to by the notary and the principal before the notarial act**. Ohio does not set a per-mile rate or dollar cap on travel fees, so get the total travel quote in writing before the notary leaves.
+- **Mobile notary travel fees:** Under [R.C. 147.08(D)(1)](https://codes.ohio.gov/ohio-revised-code/section-147.08), a notary may charge a **"reasonable travel fee"** in addition to the notarial act fee, **only if agreed to by the notary and the principal before the notarial act**. Ohio does not set a per-mile rate or dollar cap on travel fees, so get the total travel quote in writing before the notary leaves. Compare other states in [mobile notary travel fees by state](/open/mobile-notary-travel-fees/).
 - **Retail counters:** Shipping stores and print shops (such as [The UPS Store](/free/ups-store-notary/)) set their own prices within state law and may charge separately for non-notarial services like printing, copying, or scanning. Ask for the itemized quote before signing.
 
 ## Copy certification and free certificate corrections
