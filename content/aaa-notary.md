@@ -16,7 +16,7 @@ These are examples we read on 2026-12-15, not a complete list. Your club may do 
 
 | AAA club (area) | What its own page says | Source |
 | --- | --- | --- |
-| AAA Hoosier (Indiana) | "Free notary service is available to members at our AAA Hoosier service center locations for most documents requiring notary public certification." Bring "a valid government-issued photo ID and your AAA membership card." "Please make an appointment." | [AAA Notary Service](https://www.hoosier.aaa.com/membership/notary-service) |
+| AAA Hoosier (Indiana) | "For your convenience, all AAA Hoosier service centers provide free notary service." "Documents to be notarized must be signed in the presence of the Notary Public." The earlier notary-service page (which asked members to make an appointment and bring photo ID and a membership card) returned 404 on 2026-12-27; appointment and ID details are now **unverified**. | [AAA Hoosier Member Handbook](https://www.hoosier.aaa.com/membership/handbook) (read 2026-12-27) |
 | AAA South Jersey | Free for members "at all AAA South Jersey offices for most documents." "Members receive 5 free documents notarized. Each addional document will cost $2.50." Will not notarize "Wills, Living Wills, medical directive, depositions, I-9s, lease/rental documents, mortgage/refinance documents, divorce decrees, powers of attorney," and "will NOT provide any witnesses." | [Notary Services](https://southjersey.aaa.com/financial/notary-services) |
 | AAA North Penn (Pennsylvania) | "A free notary service is available to members for most documents. However, a clerical fee may apply for more detailed documents." Service "is limited to the member whose name appears on the membership card." | [Member Handbook, rev. 3/2026 (PDF)](https://northpenn.aaa.com/AAA/media/PDF-Assets/Membership/AAA-NP_Member-Handbook_03-2026.pdf) |
 | AAA Northeast | "Free notary service is available to members at select AAA branch locations for most documents requiring notary public certification." (article last updated August 12, 2025) | [AAA Northeast: 7 branch services](https://magazine.northeast.aaa.com/daily/life/aaa/6-aaa-services-at-your-local-branch/) |
@@ -27,7 +27,7 @@ These are examples we read on 2026-12-15, not a complete list. Your club may do 
 What the examples show:
 
 - **"Free" depends on your club, your membership level and your document.** The ace.aaa.com page makes it free only for Premier members (up to five signatures a day); Mountain West lists $10 per signature for members under its California prices; Club Alliance's Pennsylvania page limits free notarization to automobile, travel and AAA financial documents. South Jersey caps free service at 5 documents.
-- **Not every branch has a notary.** AAA Northeast and Mountain West say "select" locations; Hoosier asks for an appointment.
+- **Not every branch has a notary.** AAA Northeast and Mountain West say "select" locations; Hoosier says all its service centers provide free notary service.
 - **Some documents are refused.** South Jersey and Mountain West both name wills and I-9s; South Jersey also lists powers of attorney, mortgage documents and others. Mountain West's page, by contrast, lists "Power of attorney" and "Trusts" among documents its notaries can notarize.
 - **Witnesses are not provided** at South Jersey or Mountain West; bring your own if your document needs them.
 - **Non-members:** the ace.aaa.com, Mountain West and Club Alliance pages say non-members can use the notary at a higher price; North Penn limits it to the member named on the card. Hoosier, South Jersey and Northeast only describe service for members (non-member access **unverified**).
@@ -43,7 +43,7 @@ Which states the ace.aaa.com price list applies in is not stated on that page, a
 
 ## What to ask your AAA branch before you go
 
-1. **Does this branch have a notary, and do I need an appointment?** Hoosier asks for one; ace.aaa.com says appointments are available at Auto Club of Southern California branches.
+1. **Does this branch have a notary, and do I need an appointment?** Hoosier's earlier notary page asked for an appointment, but that page now returns 404, so call ahead; ace.aaa.com says appointments are available at Auto Club of Southern California branches.
 2. **Is it free at my membership level, and for how many documents or signatures?**
 3. **Will you notarize this type of document?** Name it (will, trust, power of attorney, deed, mortgage, I-9, vehicle title, affidavit).
 4. **Can a non-member or a second signer come with me?** All signers must be present with ID, and some clubs serve only the member named on the card.

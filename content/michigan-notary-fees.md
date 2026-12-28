@@ -42,7 +42,7 @@ If you are weighing a remote session against an in-person visit, see our [online
 
 ## Mobile travel fees, banks, and retail options
 
-- **Mobile travel fees:** Under [MCL 55.285(7)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-55-285), a notary and client may agree on a **separate travel fee** *before the notary commences to travel*. Michigan does not set a per-mile cap or flat travel ceiling in the statute, so ask for a written quote separating the $10-max notarial fee from any travel charge before booking.
+- **Mobile travel fees:** Under [MCL 55.285(7)](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-55-285), a notary and client may agree on a **separate travel fee** *before the notary commences to travel*. Michigan does not set a per-mile cap or flat travel ceiling in the statute, so ask for a written quote separating the $10-max notarial fee from any travel charge before booking. For how other states handle travel charges, see [mobile notary travel fees by state](/open/mobile-notary-travel-fees/).
 - **Free and low-cost options:** Charging a fee is optional. Many Michigan banks and [credit unions](/free/credit-union-notary/) notarize free for account holders (see our [free notary hub](/free/)). Retail counters such as [The UPS Store](/free/ups-store-notary/) set their own per-act prices within Michigan's $10 cap; for evening or weekend options, check our [open-now notary hub](/open/).
 
 ## Overcharging, civil liability, and fee disputes

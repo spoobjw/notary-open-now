@@ -28,7 +28,7 @@ This is the most a notary may charge for the notarial act itself, by state. A no
 ## How to read this table
 
 - **Maximum fee** means the legal ceiling for the notarial act, in person, per the cited source. Wording such as "per signature" or "per document" matters: a document with three signers can cost three times a per-signature fee.
-- **Travel, mileage and technology fees** are often allowed in addition to the capped fee, usually only if agreed in advance. See [open-now notaries](/open/) for examples.
+- **Travel, mileage and technology fees** are often allowed in addition to the capped fee, usually only if agreed in advance. See [open-now notaries](/open/) for examples and [mobile notary travel fees by state](/open/mobile-notary-travel-fees/) for the state-by-state travel rules.
 - **Remote online** figures come from the National Notary Association chart (updated {{nna_updated}}) and are shown for convenience. They were not each checked against state law. See [online notarization](/online/) for the remote figures we did confirm.
 - **Free by law** in a few narrow cases such as voting materials. See [free notaries](/free/). Some banks also notarize free for their own customers as a business policy, for example [Bank of America](/free/bank-of-america-notary/); others, like [Chase](/free/chase-notary/), [Wells Fargo](/free/wells-fargo-notary/) and [U.S. Bank](/free/us-bank-notary/), don't publish a price. Retail stores set their own price within the cap; see [UPS Store notary prices](/free/ups-store-notary/) for examples.
 
