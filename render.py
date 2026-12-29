@@ -98,6 +98,26 @@ class Site:
             "r.style.display=(!q||r.getAttribute('data-name').indexOf(q)>-1)?'':'none';});});})();</script>"
         )
 
+    def ron_fees_table(self):
+        data = json.loads((ROOT / "data" / "ron_fees.json").read_text())
+        rows = []
+        for s in data["states"]:
+            name = esc(s["name"])
+            target = s.get("guide") or f'/notary-fees-by-state/#{s["abbr"].lower()}'
+            name = f'<a href="{target}">{name}</a>'
+            src = "".join(f'<a href="{esc(u)}">{esc(l)}</a>' for l, u in s["sources"])
+            detail = esc(s["detail"]).replace("unverified", "<strong>unverified</strong>")
+            rows.append(
+                f'<tr id="ron-{s["abbr"].lower()}"><td class="st">{name}</td>'
+                f'<td><strong>{esc(s["fee"])}</strong></td><td>{detail}</td>'
+                f'<td class="src">{src}</td></tr>'
+            )
+        return (
+            '<div class="tablewrap"><table class="plain ron"><thead><tr>'
+            "<th>State</th><th>Remote or electronic notary fee</th><th>Details</th><th>Source</th>"
+            "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
+        )
+
     def coverage(self):
         c = {"verified": 0, "partial": 0, "unverified": 0}
         for s in FEES["states"]:
@@ -143,6 +163,8 @@ class Site:
             name, _, arg = m.group(1).partition(":")
             name = name.strip(); arg = arg.strip()
             if name == "fees_table": return self.fees_table()
+            if name == "ron_fees_table": return self.ron_fees_table()
+            if name == "ron_fees_count": return str(len(json.loads((ROOT / "data" / "ron_fees.json").read_text())["states"]))
             if name == "state_index": return self.state_index()
             if name == "pages": return self.page_list(arg)
             if name == "latest": return self.latest(int(arg or 5))
