@@ -49,7 +49,7 @@ For Texas, Florida, and New York, our state guides note that the fee statutes we
 1. Ask for the total price, with the notarial fee and any travel fee shown separately.
 2. In states that require agreement in advance, agree on the travel fee before the notary starts traveling.
 3. Compare the notarial part of the price with your state's maximum in the [fee table](/notary-fees-by-state/).
-4. If you cannot meet in person, see [online notarization](/online/); if you need a notary outside business hours, start with the [open-now checklist](/open/).
+4. If you cannot meet in person, see [online notarization](/online/) and [remote online notarization fee caps by state](/online/remote-notarization-fees-by-state/); if you need a notary outside business hours, start with the [open-now checklist](/open/).
 5. If you are unsure which notarization your paperwork needs, ask the agency or party that requires the document.
 
 ## Sources
