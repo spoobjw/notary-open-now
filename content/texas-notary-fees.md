@@ -40,7 +40,7 @@ Under [Texas Government Code § 406.111](https://statutes.capitol.texas.gov/Docs
 - **Online acknowledgment (1 signature):** up to **$35** ($25 online fee + $10 first signature), plus **$1** for each additional signature.
 - **Online oath or affirmation with certificate and seal:** up to **$35** ($25 online fee + $10 act fee).
 
-Remote notarization platforms may structure their pricing within or alongside these rules; see [online notarization](/online/) for confirmed state caps and a published retail example ([FedEx Office online notary](/open/fedex-office-notary/)).
+Remote notarization platforms may structure their pricing within or alongside these rules; see [remote online notarization fee caps by state](/online/remote-notarization-fees-by-state/#ron-tx) for confirmed state caps and a published retail example ([FedEx Office online notary](/open/fedex-office-notary/)).
 
 ## Posted fee schedules, itemized bills, and travel fees
 
