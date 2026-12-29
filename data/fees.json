@@ -254,7 +254,7 @@
       "sources": [
         [
           "5 ILCS 312/3-104",
-          "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=000503120K3-104"
+          "https://www.ilga.gov/legislation/ilcs/documents/000503120K3-104.htm"
         ],
         [
           "14 Ill. Adm. Code 176.540 (Cornell LII)",
@@ -530,7 +530,7 @@
       "sources": [
         [
           "RSA 455:11",
-          "https://gc.nh.gov/RSA/html/XLII/455/455-11.htm"
+          "https://gencourt.state.nh.us/rsa/html/XLII/455/455-11.htm"
         ]
       ],
       "note": ""
@@ -883,9 +883,13 @@
         [
           "Wis. Stat. § 140.02(9)",
           "https://docs.legis.wisconsin.gov/statutes/statutes/140/02/9?view=section"
+        ],
+        [
+          "WI DFI Notary Public Handbook",
+          "https://apps.dfi.wi.gov/r/Content/NotaryHandBook"
         ]
       ],
-      "note": ""
+      "note": "Remote: NNA lists $5 + technology fee, but the Wisconsin DFI Notary Public Handbook (revised November 2026) says there is no maximum fee for notarial acts performed for remotely located individuals. Checked 2026-12-28."
     },
     {
       "abbr": "WY",

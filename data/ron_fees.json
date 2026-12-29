@@ -1,0 +1,489 @@
+{
+  "checked": "2026-12-28",
+  "states": [
+    {
+      "name": "Arizona",
+      "guide": "",
+      "abbr": "AZ",
+      "fee": "$10 per notarial act",
+      "detail": "The Secretary of State says notaries may not charge more for electronic or remote notarizations than for traditional ones.",
+      "sources": [
+        [
+          "AZ Secretary of State: Remote & eNotary",
+          "https://azsos.gov/business/notary-public/remote-enotary"
+        ]
+      ]
+    },
+    {
+      "name": "Arkansas",
+      "guide": "",
+      "abbr": "AR",
+      "fee": "No dollar maximum stated",
+      "detail": "Electronic notaries' fees must be reasonable and agreed upon by the notary and signer before the act.",
+      "sources": [
+        [
+          "AR Notary Handbook",
+          "https://www.sos.arkansas.gov/uploads/bcs/NotaryHandbook2025.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "Colorado",
+      "guide": "",
+      "abbr": "CO",
+      "fee": "$25 per electronic signature",
+      "detail": "Charged instead of the regular $15-per-document fee. The statute describes this fee as applying to the notary's electronic signature.",
+      "sources": [
+        [
+          "C.R.S. § 24-21-529 (Public.Law)",
+          "https://colorado.public.law/statutes/crs_24-21-529"
+        ]
+      ]
+    },
+    {
+      "name": "Connecticut",
+      "guide": "",
+      "abbr": "CT",
+      "fee": "$10 per act",
+      "detail": "Connecticut does not allow full remote online notarization; its video procedure uses a physical document delivered to the notary. $10 has applied to any notarial act since July 1, 2026.",
+      "sources": [
+        [
+          "CT Notary Public Manual (Rev. 2026-2)",
+          "https://portal.ct.gov/-/media/sots/business-services/notary/2026/state_of_connecticut_notary_public_manual.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "Delaware",
+      "guide": "",
+      "abbr": "DE",
+      "fee": "$25 per act on an electronic record",
+      "detail": "Compared with $5 for an act on a tangible record. The notary may waive the fee.",
+      "sources": [
+        [
+          "29 Del. C. § 4311",
+          "https://delcode.delaware.gov/title29/c043/sc01/"
+        ]
+      ]
+    },
+    {
+      "name": "Florida",
+      "guide": "/states/florida-notary-fees/",
+      "abbr": "FL",
+      "fee": "$25 per online notarial act",
+      "detail": "Fees for non-notarial services, including those of a remote online notarization service provider, are not governed by this cap and may be charged separately.",
+      "sources": [
+        [
+          "Fla. Stat. § 117.275",
+          "https://www.flsenate.gov/Laws/Statutes/2026/117.275"
+        ]
+      ]
+    },
+    {
+      "name": "Hawaii",
+      "guide": "",
+      "abbr": "HI",
+      "fee": "$25 per remote notarial act",
+      "detail": "Applies to the listed notarial acts performed for a remotely located individual, except affixing a certificate to a duplicate original.",
+      "sources": [
+        [
+          "HRS § 456-17(8)",
+          "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0456/HRS_0456-0017.htm"
+        ]
+      ]
+    },
+    {
+      "name": "Idaho",
+      "guide": "",
+      "abbr": "ID",
+      "fee": "$5 per notarial act",
+      "detail": "General fee for any notarial act; the statute allows additional compensation for actual and reasonable travel expenses.",
+      "sources": [
+        [
+          "Idaho Code § 51-133",
+          "https://legislature.idaho.gov/statutesrules/idstat/title51/t51ch1/sect51-133/"
+        ]
+      ]
+    },
+    {
+      "name": "Illinois",
+      "guide": "/states/illinois-notary-fees/",
+      "abbr": "IL",
+      "fee": "$25 per electronic notarial act",
+      "detail": "A reasonable fee may also be charged to recover the cost of copying a journal entry or recording. Itemized receipts must show notarial fees separately from other charges. Current text: P.A. 104-83, effective January 1, 2026.",
+      "sources": [
+        [
+          "5 ILCS 312/3-104",
+          "https://www.ilga.gov/legislation/ilcs/documents/000503120K3-104.htm"
+        ]
+      ]
+    },
+    {
+      "name": "Indiana",
+      "guide": "",
+      "abbr": "IN",
+      "fee": "$25 per remote notarial act",
+      "detail": "A reasonable fee may also recover costs of copying electronic journal entries or audiovisual recordings.",
+      "sources": [
+        [
+          "IC 33-42-17-9",
+          "https://iga.in.gov/ic/2026/Title_33/Article_42/Chapter_17.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "Kansas",
+      "guide": "",
+      "abbr": "KS",
+      "fee": "No dollar maximum stated",
+      "detail": "The fee must be disclosed and agreed to before the notarization, with disclosure that the fee is permitted but not required by law. Kansas has allowed remote online notarization since January 1, 2022.",
+      "sources": [
+        [
+          "KS Secretary of State (K.A.R. 7-43-16)",
+          "https://sos.ks.gov/general-services/notary.html"
+        ]
+      ]
+    },
+    {
+      "name": "Kentucky",
+      "guide": "",
+      "abbr": "KY",
+      "fee": "No dollar amount stated",
+      "detail": "Electronic notarization fees must comply with KRS 64.300 and be clearly disclosed in advance. Payment for non-notarial services is not governed by this section.",
+      "sources": [
+        [
+          "KRS 423.430",
+          "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49515"
+        ]
+      ]
+    },
+    {
+      "name": "Maine",
+      "guide": "",
+      "abbr": "ME",
+      "fee": "No dollar maximum stated",
+      "detail": "Any fee must be disclosed in writing and consented to before the notarial act.",
+      "sources": [
+        [
+          "ME Chapter 700 rules, § 2(E)",
+          "https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/Notary-20Rules.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "Maryland",
+      "guide": "",
+      "abbr": "MD",
+      "fee": "$30 per remote notarial act",
+      "detail": "Compared with $8 for an ordinary original notarial act.",
+      "sources": [
+        [
+          "COMAR 01.02.08.02(A)",
+          "https://dsd.maryland.gov/regulations/Pages/01.02.08.02.aspx"
+        ]
+      ]
+    },
+    {
+      "name": "Michigan",
+      "guide": "/states/michigan-notary-fees/",
+      "abbr": "MI",
+      "fee": "$10 per transaction or notarial act",
+      "detail": "The notary must display a sign or tell the individual the fee before the act. Whether a third-party platform may add a separate fee is unverified here.",
+      "sources": [
+        [
+          "MCL 55.285(7)",
+          "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-55-285"
+        ]
+      ]
+    },
+    {
+      "name": "Missouri",
+      "guide": "",
+      "abbr": "MO",
+      "fee": "$5 per signature + transaction fee",
+      "detail": "$5 per signature for an electronic acknowledgment, jurat, or signature witnessing. A remote transaction fee, with no dollar amount stated, must be agreed in advance and explained as separate and not mandated by law.",
+      "sources": [
+        [
+          "RSMo § 486.960",
+          "https://revisor.mo.gov/main/OneSection.aspx?section=486.960"
+        ],
+        [
+          "RSMo § 486.1160",
+          "https://revisor.mo.gov/main/OneSection.aspx?section=486.1160"
+        ]
+      ]
+    },
+    {
+      "name": "Montana",
+      "guide": "",
+      "abbr": "MT",
+      "fee": "$10 per act + electronic fee",
+      "detail": "The additional fee is set as provided by rule; the notary must explain it, and the requester must agree to the amount in advance. The current dollar limit on the additional fee is unverified here.",
+      "sources": [
+        [
+          "MCA § 1-5-626",
+          "https://mca.legmt.gov/bills/mca/title_0010/chapter_0050/part_0060/section_0260/0010-0050-0060-0260.html"
+        ]
+      ]
+    },
+    {
+      "name": "Nebraska",
+      "guide": "",
+      "abbr": "NE",
+      "fee": "$25 per online act + regular fee",
+      "detail": "Added to any fee authorized by § 33-133, such as $5 for taking an acknowledgment: up to $30 for that combination.",
+      "sources": [
+        [
+          "Neb. Rev. Stat. § 64-412",
+          "https://nebraskalegislature.gov/laws/statutes.php?statute=64-412"
+        ],
+        [
+          "Neb. Rev. Stat. § 33-133",
+          "https://nebraskalegislature.gov/laws/statutes.php?statute=33-133"
+        ]
+      ]
+    },
+    {
+      "name": "Nevada",
+      "guide": "",
+      "abbr": "NV",
+      "fee": "$25 per signature (acknowledgment or jurat); $25 for an oath",
+      "detail": "This is the fee schedule for electronic notarial acts.",
+      "sources": [
+        [
+          "NRS 240.197",
+          "https://www.leg.state.nv.us/nrs/nrs-240.html"
+        ]
+      ]
+    },
+    {
+      "name": "New Hampshire",
+      "guide": "",
+      "abbr": "NH",
+      "fee": "$25 per remote act",
+      "detail": "The statute says a notary \"shall be entitled to a fee of $25 per act\" for a remotely located individual.",
+      "sources": [
+        [
+          "RSA 455:11(III)",
+          "https://gencourt.state.nh.us/rsa/html/XLII/455/455-11.htm"
+        ]
+      ]
+    },
+    {
+      "name": "New Mexico",
+      "guide": "",
+      "abbr": "NM",
+      "fee": "$5 per acknowledgment, jurat, or oath + up to $25 technology fee",
+      "detail": "The technology fee is per electronically performed notarial act. For one acknowledgment or jurat, the combined maximum is $30.",
+      "sources": [
+        [
+          "NM Secretary of State Notary Handbook",
+          "https://www.sos.nm.gov/wp-content/uploads/2023/10/Notary-Handbook-100223.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "New York",
+      "guide": "/states/new-york-notary-fees/",
+      "abbr": "NY",
+      "fee": "$25 per electronic notarial act",
+      "detail": "Inclusive of all costs incurred by the notary public. Rule effective January 25, 2023.",
+      "sources": [
+        [
+          "19 NYCRR § 182.11(g) (Cornell LII)",
+          "https://www.law.cornell.edu/regulations/new-york/19-NYCRR-182.11"
+        ]
+      ]
+    },
+    {
+      "name": "North Dakota",
+      "guide": "",
+      "abbr": "ND",
+      "fee": "$5 per act + technology fee",
+      "detail": "Technology fee only if the notary incurred technology costs, the parties agreed in advance, and the notary explained it is separate. No dollar limit on the technology fee is stated in this section.",
+      "sources": [
+        [
+          "N.D.C.C. § 44-06.1-28",
+          "https://www.ndlegis.gov/cencode/t44c06-1.pdf"
+        ]
+      ]
+    },
+    {
+      "name": "Ohio",
+      "guide": "/states/ohio-notary-fees/",
+      "abbr": "OH",
+      "fee": "$30 per online notarization + up to $10 technology fee per session",
+      "detail": "Not calculated per signature. The technology fee may be charged even if the act is not completed, for example if the signer fails identification. Current text effective April 3, 2025.",
+      "sources": [
+        [
+          "Ohio Rev. Code § 147.08",
+          "https://codes.ohio.gov/ohio-revised-code/section-147.08"
+        ]
+      ]
+    },
+    {
+      "name": "Oklahoma",
+      "guide": "",
+      "abbr": "OK",
+      "fee": "$25 per remote online notarial act",
+      "detail": "Secretary of State FAQ, citing 49 O.S. § 209.",
+      "sources": [
+        [
+          "OK Secretary of State remote notarization FAQ",
+          "https://oklahoma.gov/sos/notary/remote-online-notary-information.html"
+        ]
+      ]
+    },
+    {
+      "name": "Oregon",
+      "guide": "",
+      "abbr": "OR",
+      "fee": "$25 per remote notarial act",
+      "detail": "Compared with $10 per notarial act otherwise.",
+      "sources": [
+        [
+          "ORS 194.400(1) (Public.Law)",
+          "https://oregon.public.law/statutes/ors_194.400"
+        ]
+      ]
+    },
+    {
+      "name": "Pennsylvania",
+      "guide": "/states/pennsylvania-notary-fees/",
+      "abbr": "PA",
+      "fee": "Up to $20 per act + regular fee",
+      "detail": "For a single-signer $5 acknowledgment, the total is up to $25. Final-form regulations took effect March 28, 2026.",
+      "sources": [
+        [
+          "4 Pa. Code § 167.3",
+          "https://www.pacodeandbulletin.gov/secure/pacode/data/004/chapter167/s167.3.html"
+        ],
+        [
+          "56 Pa.B. 1672",
+          "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-13/438.html"
+        ]
+      ]
+    },
+    {
+      "name": "Rhode Island",
+      "guide": "",
+      "abbr": "RI",
+      "fee": "$25 per document or notarization",
+      "detail": "Same as for other notarizations. All fees must be disclosed before the act.",
+      "sources": [
+        [
+          "R.I. Gen. Laws § 42-30.1-20.1",
+          "https://webserver.rilegislature.gov/Statutes/TITLE42/42-30.1/42-30.1-20.1.htm"
+        ]
+      ]
+    },
+    {
+      "name": "Tennessee",
+      "guide": "",
+      "abbr": "TN",
+      "fee": "$25 per online notarization",
+      "detail": "Secretary of State FAQ, citing Tennessee Rule 1360-07-03-.03.",
+      "sources": [
+        [
+          "TN Secretary of State online fee FAQ",
+          "https://sos.tn.gov/businesses/faqs/what-is-the-fee-that-can-be-charged-for-an-online-notarization"
+        ]
+      ]
+    },
+    {
+      "name": "Texas",
+      "guide": "/states/texas-notary-fees/",
+      "abbr": "TX",
+      "fee": "Up to $25 per online notarization + regular fee",
+      "detail": "Added to the regular fees; for an acknowledgment of one signature ($10), the total is up to $35. Online fee rule effective July 1, 2018.",
+      "sources": [
+        [
+          "Tex. Gov't Code § 406.111",
+          "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.406.htm#406.111"
+        ],
+        [
+          "TX Secretary of State fee schedule",
+          "https://www.sos.texas.gov/notary-and-apostille/notaries-can-charge"
+        ]
+      ]
+    },
+    {
+      "name": "Utah",
+      "guide": "",
+      "abbr": "UT",
+      "fee": "$25 per listed item in a remote notarization",
+      "detail": "Replaces the regular fees (generally $10 per signature, page, or person) for an acknowledgment, certified copy, jurat, oath without a signature, or signature witnessing.",
+      "sources": [
+        [
+          "Utah Code § 46-1-12(1)(b) (Justia, 2026)",
+          "https://law.justia.com/codes/utah/title-46/chapter-1/section-12/"
+        ]
+      ]
+    },
+    {
+      "name": "Virginia",
+      "guide": "",
+      "abbr": "VA",
+      "fee": "$25 for the listed electronic acts",
+      "detail": "Covers acknowledgment of an electronic document, oaths or affirmations, electronic affidavits and depositions, and certified copies of electronic documents.",
+      "sources": [
+        [
+          "Va. Code § 47.1-19(B)",
+          "https://law.lis.virginia.gov/vacode/title47.1/chapter1/section47.1-19/"
+        ]
+      ]
+    },
+    {
+      "name": "Washington",
+      "guide": "",
+      "abbr": "WA",
+      "fee": "$25 per remote notarial act",
+      "detail": "Listed as the fee for a remote notarial act, not as an addition to the regular $15 fee.",
+      "sources": [
+        [
+          "WAC 308-30-220",
+          "https://app.leg.wa.gov/WAC/default.aspx?cite=308-30-220"
+        ]
+      ]
+    },
+    {
+      "name": "West Virginia",
+      "guide": "",
+      "abbr": "WV",
+      "fee": "$10 per signature notarized",
+      "detail": "General maximum; this fee section does not set a separate remote fee.",
+      "sources": [
+        [
+          "W. Va. Code § 39-4-30",
+          "https://code.wvlegislature.gov/39-4-30/"
+        ]
+      ]
+    },
+    {
+      "name": "Wisconsin",
+      "guide": "",
+      "abbr": "WI",
+      "fee": "No maximum fee for remote acts",
+      "detail": "The state Department of Financial Institutions handbook, revised November 2026, says there is no maximum fee for acts performed for remotely located individuals. This differs from the National Notary Association chart (see below).",
+      "sources": [
+        [
+          "WI DFI Notary Public Handbook",
+          "https://apps.dfi.wi.gov/r/Content/NotaryHandBook"
+        ]
+      ]
+    },
+    {
+      "name": "Wyoming",
+      "guide": "",
+      "abbr": "WY",
+      "fee": "$10 per act + technology fee",
+      "detail": "The total fee must be agreed in advance, and the notary must explain that the technology fee is separate and not set by law. No dollar limit on the technology fee is stated.",
+      "sources": [
+        [
+          "Wyo. Stat. § 32-3-126",
+          "https://wyoleg.gov/statutes/compress/title32.pdf"
+        ]
+      ]
+    }
+  ]
+}
