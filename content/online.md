@@ -8,6 +8,8 @@ last_checked: 2026-12-24
 ---
 Remote online notarization (RON) lets a commissioned notary perform a notarial act over live audio-video instead of in person. Not every state allows it, rules differ, and some offices or agencies may not accept remotely notarized documents. Ask the party that requires your document whether it accepts them.
 
+For the full comparison, including units and extra technology charges, see [remote online notarization fee caps by state](/online/remote-notarization-fees-by-state/).
+
 ## Fee limits for remote and electronic acts we confirmed
 
 | State | Remote or electronic act | Source |

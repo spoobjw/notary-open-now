@@ -37,7 +37,7 @@ Ohio permits remote online notarization over live two-way audio-video communicat
 - **Up to $10 technology fee per session:** Under [R.C. 147.08(D)(2)](https://codes.ohio.gov/ohio-revised-code/section-147.08), a notary may charge up to **$10** for using an online notarization system, bringing the combined statutory maximum for one online act in one session to **$40**.
 - **Technology fee can apply even if the session fails:** [R.C. 147.08(D)(2)](https://codes.ohio.gov/ohio-revised-code/section-147.08) expressly allows the notary to charge the technology fee *"regardless of whether the notarial act is completed, such as when a signer fails to pass the identification process in the online notarization system,"* capped at $10 total per session.
 
-For how Ohio compares with other states' remote caps, see our [online notarization hub](/online/). Ask the agency or party that requires your document whether it accepts a remotely notarized record before paying for an online session.
+For how Ohio compares with other states' remote caps, see [remote online notarization fee caps by state](/online/remote-notarization-fees-by-state/#ron-oh) or our [online notarization hub](/online/). Ask the agency or party that requires your document whether it accepts a remotely notarized record before paying for an online session.
 
 ## Travel fees and retail locations
 
