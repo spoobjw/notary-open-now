@@ -1,0 +1,716 @@
+{
+  "checked": "2026-12-29",
+  "states": [
+    {
+      "abbr": "AL",
+      "category": "limited",
+      "detail": "A signer may appear through recorded two-way audio-video for an acknowledgment, but all documents used during the communication must be provided to the notary for authentication and original signature. The signer must be in the United States. Not available for voting-related purposes.",
+      "date": "Amendments effective October 1, 2026; original date unverified",
+      "sources": [
+        [
+          "Alabama Act 2026-536",
+          "https://arc-sos.state.al.us/ucp/L2121895.AI1.pdf"
+        ],
+        [
+          "AL Secretary of State",
+          "https://www.sos.alabama.gov/administrative-services/notaries-public"
+        ]
+      ],
+      "name": "Alabama",
+      "guide": ""
+    },
+    {
+      "abbr": "AK",
+      "name": "Alaska",
+      "category": "allowed",
+      "detail": "The notary must notify the Lieutenant Governor's office and be approved first. Communication must be real-time audio-video.",
+      "date": "Related administrative rules: by January 1, 2021",
+      "guide": "",
+      "sources": [
+        [
+          "AK Lieutenant Governor",
+          "https://ltgov.alaska.gov/notaries-public/updated-notarial-capabilities/"
+        ]
+      ]
+    },
+    {
+      "abbr": "AZ",
+      "name": "Arizona",
+      "category": "allowed",
+      "detail": "Arizona notaries can apply separately to become remote online notaries and must contract with a technology vendor.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "AZ Secretary of State",
+          "https://azsos.gov/business/notary-public/remote-enotary"
+        ]
+      ]
+    },
+    {
+      "abbr": "AR",
+      "name": "Arkansas",
+      "category": "allowed",
+      "detail": "An eNotary in good standing may use an approved remote provider. The notary must be in Arkansas; the signer may be elsewhere.",
+      "date": "Act 1047 of 2021; date unverified",
+      "guide": "",
+      "sources": [
+        [
+          "AR Secretary of State",
+          "https://www.sos.arkansas.gov/business-commercial-services-bcs/enotary"
+        ]
+      ]
+    },
+    {
+      "abbr": "CA",
+      "category": "unavailable",
+      "detail": "California notaries cannot yet perform remote online notarizations under Senate Bill 696. The signer must be physically present.",
+      "date": "When the Secretary of State certifies completion of the technology project, or January 1, 2030, whichever comes first",
+      "sources": [
+        [
+          "CA Secretary of State FAQ",
+          "https://www.sos.ca.gov/notary/faqs"
+        ]
+      ],
+      "name": "California",
+      "guide": "/states/california-notary-fees/"
+    },
+    {
+      "abbr": "CO",
+      "name": "Colorado",
+      "category": "allowed",
+      "detail": "Only an active notary approved as a remote notary may perform remote notarizations. The notary must be in Colorado.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "CO Secretary of State FAQ",
+          "https://www.coloradosos.gov/pubs/notary/FAQ/remote.html"
+        ]
+      ]
+    },
+    {
+      "abbr": "CT",
+      "category": "limited",
+      "detail": "Connecticut does not allow full remote online notarization. The signer signs on video, then delivers the physical document to the notary. Wills, trusts, real estate closing documents, health care directives, standby guardianship papers, and powers of attorney are excluded.",
+      "date": "Unverified",
+      "sources": [
+        [
+          "CT Notary Public Manual (2026-2)",
+          "https://portal.ct.gov/-/media/sots/business-services/notary/2026/state_of_connecticut_notary_public_manual.pdf"
+        ]
+      ],
+      "name": "Connecticut",
+      "guide": ""
+    },
+    {
+      "abbr": "DE",
+      "name": "Delaware",
+      "category": "allowed",
+      "detail": "A notarial officer located in Delaware may use communication technology for a remotely located individual.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "29 Del. C. § 4320",
+          "https://delcode.delaware.gov/title29/c043/sc02/index.html"
+        ]
+      ]
+    },
+    {
+      "abbr": "DC",
+      "name": "District of Columbia",
+      "category": "allowed",
+      "detail": "A District notary with a remote endorsement may perform the act through real-time audio-visual communication while physically in D.C.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "DC Notary Commissions",
+          "https://os.dc.gov/service/notary-commissions"
+        ]
+      ]
+    },
+    {
+      "abbr": "FL",
+      "name": "Florida",
+      "category": "allowed",
+      "detail": "Florida notaries may perform remote online notarizations after completing an application and training.",
+      "date": "January 1, 2020",
+      "guide": "/states/florida-notary-fees/",
+      "sources": [
+        [
+          "FL Department of State",
+          "https://dos.fl.gov/sunbiz/other-services/notaries/remote-online-notary-public"
+        ]
+      ]
+    },
+    {
+      "abbr": "HI",
+      "name": "Hawaii",
+      "category": "allowed",
+      "detail": "A remote online notary located in Hawaii may notarize for a remotely located individual using communication technology. The session must be recorded.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "HRS § 456-23",
+          "https://data.capitol.hawaii.gov/hrscurrent/Vol10_Ch0436-0474/HRS0456/HRS_0456-0023.htm"
+        ]
+      ]
+    },
+    {
+      "abbr": "ID",
+      "name": "Idaho",
+      "category": "allowed",
+      "detail": "A notary located in Idaho may use communication technology for a remotely located individual.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "Idaho Code § 51-114A",
+          "https://legislature.idaho.gov/statutesrules/idstat/title51/t51ch1/sect51-114a/"
+        ]
+      ]
+    },
+    {
+      "abbr": "IL",
+      "name": "Illinois",
+      "category": "allowed",
+      "detail": "Illinois notaries may perform remote notarial acts; the signer appears using audio-video technology.",
+      "date": "Unverified",
+      "guide": "/states/illinois-notary-fees/",
+      "sources": [
+        [
+          "14 Ill. Adm. Code § 176.710 (Cornell LII)",
+          "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-14-SS-176.710"
+        ]
+      ]
+    },
+    {
+      "abbr": "IN",
+      "name": "Indiana",
+      "category": "allowed",
+      "detail": "A notary must register with the Secretary of State as a remote notary first.",
+      "date": "Earlier of the effective date of specified rules or July 1, 2020",
+      "guide": "",
+      "sources": [
+        [
+          "IC 33-42-17",
+          "https://iga.in.gov/ic/2026/Title_33/Article_42/Chapter_17.pdf"
+        ]
+      ]
+    },
+    {
+      "abbr": "IA",
+      "name": "Iowa",
+      "category": "allowed",
+      "detail": "The notary and signer meet through an approved live audio-visual platform. Notaries must complete approved training.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "IA Secretary of State",
+          "https://sos.iowa.gov/remote-online-notarization"
+        ]
+      ]
+    },
+    {
+      "abbr": "KS",
+      "name": "Kansas",
+      "category": "allowed",
+      "detail": "Kansas notaries may provide remote online notarizations.",
+      "date": "January 1, 2022",
+      "guide": "",
+      "sources": [
+        [
+          "KS Secretary of State",
+          "https://sos.ks.gov/general-services/notary.html"
+        ]
+      ]
+    },
+    {
+      "abbr": "KY",
+      "name": "Kentucky",
+      "category": "allowed",
+      "detail": "An online notary must register with the Secretary of State and be physically in Kentucky during the electronic notarization.",
+      "date": "January 1, 2020",
+      "guide": "",
+      "sources": [
+        [
+          "KRS 423.355",
+          "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49500"
+        ]
+      ]
+    },
+    {
+      "abbr": "LA",
+      "name": "Louisiana",
+      "category": "allowed",
+      "detail": "A commissioned Louisiana notary may be authorized after an online course and quiz and approval by the Secretary of State.",
+      "date": "Registration began February 1, 2022",
+      "guide": "",
+      "sources": [
+        [
+          "LA Secretary of State",
+          "https://www.sos.la.gov/notary/ron-requirements"
+        ]
+      ]
+    },
+    {
+      "abbr": "ME",
+      "name": "Maine",
+      "category": "allowed",
+      "detail": "The notarial officer must submit notice to the Secretary of State and receive approval beforehand.",
+      "date": "July 1, 2023",
+      "guide": "",
+      "sources": [
+        [
+          "ME Secretary of State",
+          "https://www.maine.gov/sos/corporations-commissions/commissions/apply-to-be-a-remote-electronic-notary"
+        ]
+      ]
+    },
+    {
+      "abbr": "MD",
+      "name": "Maryland",
+      "category": "allowed",
+      "detail": "Notaries file a remote notary notification. Remote acts on electronic records use an authorized remote online notary vendor.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "MD Secretary of State",
+          "https://sos.maryland.gov/Notary/Pages/RemoteNotaryInfo.aspx"
+        ]
+      ]
+    },
+    {
+      "abbr": "MA",
+      "category": "unavailable",
+      "detail": "A 2023 law provides for online notarization, but the Secretary of the Commonwealth says training and the notification form are not yet available and notaries should not use remote platforms at this time.",
+      "date": "Not yet available",
+      "sources": [
+        [
+          "MA Secretary of the Commonwealth",
+          "https://www.sec.state.ma.us/divisions/commissions/remote-online.htm"
+        ]
+      ],
+      "name": "Massachusetts",
+      "guide": ""
+    },
+    {
+      "abbr": "MI",
+      "name": "Michigan",
+      "category": "allowed",
+      "detail": "Remote notarizations may use only state-approved remote vendor platforms.",
+      "date": "Unverified",
+      "guide": "/states/michigan-notary-fees/",
+      "sources": [
+        [
+          "MI Department of State",
+          "https://www.michigan.gov/sos/notary-services"
+        ]
+      ]
+    },
+    {
+      "abbr": "MN",
+      "name": "Minnesota",
+      "category": "allowed",
+      "detail": "The notary must register with the Secretary of State before performing remote online notarizations.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "Minn. Stat. § 358.645",
+          "https://www.revisor.mn.gov/statutes/cite/358.645"
+        ]
+      ]
+    },
+    {
+      "abbr": "MS",
+      "category": "unavailable",
+      "detail": "The Secretary of State's published Revised Mississippi Law on Notarial Acts requires the individual making a statement or signing a record to appear physically in person before the notarial officer.",
+      "date": "July 1, 2021 (published compilation)",
+      "sources": [
+        [
+          "Miss. Code § 25-34-15",
+          "https://www.sos.ms.gov/sites/default/files/regulation-enforcement/Revised%20Mississippi%20Law%20on%20Notarial%20Acts.pdf"
+        ]
+      ],
+      "name": "Mississippi",
+      "guide": ""
+    },
+    {
+      "abbr": "MO",
+      "name": "Missouri",
+      "category": "allowed",
+      "detail": "An approved electronic notary may provide services remotely. The notary must complete registration and training and select approved software.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "MO Secretary of State",
+          "https://www.sos.mo.gov/Business/Notary/ElectronicNotaryInfo"
+        ]
+      ]
+    },
+    {
+      "abbr": "MT",
+      "name": "Montana",
+      "category": "allowed",
+      "detail": "Remote online notarization uses live two-way audio-visual transmission. The notary must be physically in Montana.",
+      "date": "October 1, 2019",
+      "guide": "",
+      "sources": [
+        [
+          "MT Secretary of State",
+          "https://sosmt.gov/notary/technology-based-notarization-remote-r-o-n-ipen/"
+        ]
+      ]
+    },
+    {
+      "abbr": "NE",
+      "name": "Nebraska",
+      "category": "allowed",
+      "detail": "An online notary may perform acknowledgments, jurats, verifications or proofs, and oaths or affirmations.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "Neb. Rev. Stat. § 64-408",
+          "https://nebraskalegislature.gov/laws/statutes.php?statute=64-408"
+        ]
+      ]
+    },
+    {
+      "abbr": "NV",
+      "name": "Nevada",
+      "category": "allowed",
+      "detail": "An electronic notary may use audio-video communication; the notary must be physically in Nevada during the act.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "NRS chapter 240",
+          "https://www.leg.state.nv.us/NRS/NRS-240.html"
+        ]
+      ]
+    },
+    {
+      "abbr": "NH",
+      "name": "New Hampshire",
+      "category": "allowed",
+      "detail": "A notary located in New Hampshire may perform a notarial act using communication technology for a remotely located individual.",
+      "date": "February 6, 2022",
+      "guide": "",
+      "sources": [
+        [
+          "RSA 456-B:6-a",
+          "https://gc.nh.gov/rsa/html/XLII/456-B/456-B-6-a.htm"
+        ]
+      ]
+    },
+    {
+      "abbr": "NJ",
+      "name": "New Jersey",
+      "category": "allowed",
+      "detail": "New Jersey's updated notary program, under P.L. 2021, chapter 179, allows remote and electronic notarizations.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "NJ Division of Revenue",
+          "https://nj.gov/treasury/revenue/notary-public-law.shtml"
+        ]
+      ]
+    },
+    {
+      "abbr": "NM",
+      "name": "New Mexico",
+      "category": "allowed",
+      "detail": "The notarial officer must be approved as a remote online notary and physically located in New Mexico during the act.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "NM Secretary of State",
+          "https://www.sos.nm.gov/notary-and-apostille/notary-commissions/become-a-remote-online-notary/"
+        ]
+      ]
+    },
+    {
+      "abbr": "NY",
+      "name": "New York",
+      "category": "allowed",
+      "detail": "A qualified notary may perform an electronic notarial act using audio-video communication if the statutory conditions are met.",
+      "date": "Unverified",
+      "guide": "/states/new-york-notary-fees/",
+      "sources": [
+        [
+          "N.Y. Exec. Law § 135-c",
+          "https://www.nysenate.gov/legislation/laws/EXC/135-C"
+        ]
+      ]
+    },
+    {
+      "abbr": "NC",
+      "category": "limited",
+      "detail": "The Secretary of State still lists authorized technology providers as \"Coming Soon.\" Emergency Video Notarizations continue temporarily.",
+      "date": "Emergency Video Notarizations end 12:01 a.m. July 1, 2027, or when the first Remote Electronic Notarization license is issued",
+      "sources": [
+        [
+          "NC Secretary of State: emergency notice",
+          "https://www.sosnc.gov/divisions/notary/technology_providers"
+        ]
+      ],
+      "name": "North Carolina",
+      "guide": "/states/north-carolina-notary-fees/"
+    },
+    {
+      "abbr": "ND",
+      "name": "North Dakota",
+      "category": "allowed",
+      "detail": "The Secretary of State describes remote online notarization as a notarization for a remotely located individual on an electronic document.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "ND Secretary of State",
+          "https://www.sos.nd.gov/notary-apostille/performing-notarial-acts/performing-electronic-and-remote-notarizations"
+        ]
+      ]
+    },
+    {
+      "abbr": "OH",
+      "name": "Ohio",
+      "category": "allowed",
+      "detail": "The online notary must be in Ohio during the act. Depositions cannot be taken or certified as online notarizations.",
+      "date": "September 20, 2019",
+      "guide": "/states/ohio-notary-fees/",
+      "sources": [
+        [
+          "Ohio Rev. Code § 147.64",
+          "https://codes.ohio.gov/ohio-revised-code/section-147.64"
+        ]
+      ]
+    },
+    {
+      "abbr": "OK",
+      "name": "Oklahoma",
+      "category": "allowed",
+      "detail": "Authorized by Senate Bill 915 (2019).",
+      "date": "January 1, 2020",
+      "guide": "",
+      "sources": [
+        [
+          "OK Secretary of State",
+          "https://oklahoma.gov/sos/notary/remote-online-notary-information.html"
+        ]
+      ]
+    },
+    {
+      "abbr": "OR",
+      "name": "Oregon",
+      "category": "allowed",
+      "detail": "A commissioned notary may use audio/video technology with vendors that meet the state's requirements. Training is required.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "OR Secretary of State",
+          "https://sos.oregon.gov/business/Pages/remote-online-notarization.aspx"
+        ]
+      ]
+    },
+    {
+      "abbr": "PA",
+      "name": "Pennsylvania",
+      "category": "allowed",
+      "detail": "A Pennsylvania notary may perform a notarial act for a remotely located individual through communication technology.",
+      "date": "Permanent since October 29, 2020",
+      "guide": "/states/pennsylvania-notary-fees/",
+      "sources": [
+        [
+          "PA Department of State",
+          "https://www.pa.gov/agencies/dos/resources/notaries-resources-and-information/electronic-or-remote-notarization"
+        ]
+      ]
+    },
+    {
+      "abbr": "RI",
+      "name": "Rhode Island",
+      "category": "allowed",
+      "detail": "Notaries must use an approved solution provider. FaceTime, Zoom, WebEx, and similar technology cannot be used.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "RI Secretary of State",
+          "https://www.sos.ri.gov/Divisions/NotaryPublic/BecomeRemoteNotary"
+        ]
+      ]
+    },
+    {
+      "abbr": "SC",
+      "category": "unavailable",
+      "detail": "South Carolina's notary chapter defines personal appearance as the individual and notary being in each other's physical presence. The state separately allows registered electronic notarization.",
+      "date": "Unverified",
+      "sources": [
+        [
+          "S.C. Code § 26-1-5",
+          "https://www.scstatehouse.gov/code/t26c001.php"
+        ],
+        [
+          "SC Secretary of State",
+          "https://sos.sc.gov/news/2021-06/governor-signs-south-carolina-electronic-notary-public-act-law"
+        ]
+      ],
+      "name": "South Carolina",
+      "guide": ""
+    },
+    {
+      "abbr": "SD",
+      "name": "South Dakota",
+      "category": "allowed",
+      "detail": "Remote online notarizations are allowed; the notary must be physically in South Dakota at the time.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "SD Secretary of State",
+          "https://www.sdsos.gov/general-services/notary-public/enotary.aspx"
+        ]
+      ]
+    },
+    {
+      "abbr": "TN",
+      "name": "Tennessee",
+      "category": "allowed",
+      "detail": "Online notarization uses two-way video and audio. Notaries must complete a course and pass an examination to apply.",
+      "date": "July 1, 2019",
+      "guide": "",
+      "sources": [
+        [
+          "TN Secretary of State",
+          "https://sos.tn.gov/businesses/guides/how-to-become-an-online-notary-public"
+        ]
+      ]
+    },
+    {
+      "abbr": "TX",
+      "name": "Texas",
+      "category": "allowed",
+      "detail": "An online notary commission is required. The signer does not have to be in Texas during the notarization.",
+      "date": "July 1, 2018",
+      "guide": "/states/texas-notary-fees/",
+      "sources": [
+        [
+          "Tex. Gov't Code §§ 406.107, 406.110",
+          "https://tcss.legis.texas.gov/resources/GV/htm/GV.406.htm#406.107"
+        ]
+      ]
+    },
+    {
+      "abbr": "UT",
+      "name": "Utah",
+      "category": "allowed",
+      "detail": "A remote notary must already be a Utah notary, work with an approved vendor, and increase the notarial bond.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "UT Lieutenant Governor",
+          "https://notary.utah.gov/remote-online-notary-ron-application-process/"
+        ]
+      ]
+    },
+    {
+      "abbr": "VT",
+      "name": "Vermont",
+      "category": "allowed",
+      "detail": "The notary must be located in Vermont and hold a special commission endorsement.",
+      "date": "July 1, 2022",
+      "guide": "",
+      "sources": [
+        [
+          "26 V.S.A. § 5379",
+          "https://legislature.vermont.gov/statutes/section/26/103/05379"
+        ]
+      ]
+    },
+    {
+      "abbr": "VA",
+      "name": "Virginia",
+      "category": "allowed",
+      "detail": "A notary may base satisfactory evidence of identity on video and audio conference technology, subject to confirmation requirements.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "VA Notary Handbook",
+          "https://www.commonwealth.virginia.gov/media/governorvirginiagov/secretary-of-the-commonwealth/pdf/notary/Notary-Handbook_Final_10.7.2026.pdf"
+        ]
+      ]
+    },
+    {
+      "abbr": "WA",
+      "name": "Washington",
+      "category": "allowed",
+      "detail": "An electronic records notary located in Washington may perform a notarial act using communication technology.",
+      "date": "October 1, 2020; amendments January 1, 2027",
+      "guide": "",
+      "sources": [
+        [
+          "RCW 42.45.280",
+          "https://app.leg.wa.gov/RCW/default.aspx?cite=42.45.280"
+        ]
+      ]
+    },
+    {
+      "abbr": "WV",
+      "name": "West Virginia",
+      "category": "allowed",
+      "detail": "A notary located in West Virginia may perform a notarial act for a remotely located individual using communication technology.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "W. Va. Code § 39-4-37",
+          "https://code.wvlegislature.gov/39-4-37/"
+        ]
+      ]
+    },
+    {
+      "abbr": "WI",
+      "name": "Wisconsin",
+      "category": "allowed",
+      "detail": "Notaries must use approved technology.",
+      "date": "Law signed March 3, 2020; effective date unverified",
+      "guide": "",
+      "sources": [
+        [
+          "WI Department of Financial Institutions",
+          "https://dfi.wi.gov/Pages/ConsumerServices/NotaryPublic/RemoteOnlineNotary.aspx"
+        ]
+      ]
+    },
+    {
+      "abbr": "WY",
+      "name": "Wyoming",
+      "category": "allowed",
+      "detail": "Wyoming provides for both remote online notarization and remote ink notarization. Remote ink notarization is available only for acknowledgments.",
+      "date": "Unverified",
+      "guide": "",
+      "sources": [
+        [
+          "Wyo. Stat. § 32-3-111",
+          "https://wyoleg.gov/statutes/compress/title32.pdf"
+        ]
+      ]
+    }
+  ],
+  "unverified": [
+    "Georgia"
+  ]
+}
