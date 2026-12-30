@@ -118,6 +118,28 @@ class Site:
             "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
         )
 
+    def ron_states_table(self, category):
+        data = json.loads((ROOT / "data" / "ron_states.json").read_text())
+        rows = []
+        for s in data["states"]:
+            if s["category"] != category:
+                continue
+            target = s.get("guide") or f'/notary-fees-by-state/#{s["abbr"].lower()}'
+            src = "".join(f'<a href="{esc(u)}">{esc(l)}</a>' for l, u in s["sources"])
+            def fmt(v):
+                if v == "Unverified":
+                    return "<strong>unverified</strong>"
+                return esc(v)
+            rows.append(
+                f'<tr id="ron-state-{s["abbr"].lower()}"><td class="st"><a href="{esc(target)}">{esc(s["name"])}</a></td>'
+                f'<td>{fmt(s["detail"])}</td><td>{fmt(s["date"])}</td><td class="src">{src}</td></tr>'
+            )
+        return (
+            '<div class="tablewrap"><table class="plain ron"><thead><tr>'
+            "<th>State</th><th>What the state source says</th><th>Effective date</th><th>Source</th>"
+            "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>"
+        )
+
     def coverage(self):
         c = {"verified": 0, "partial": 0, "unverified": 0}
         for s in FEES["states"]:
@@ -164,6 +186,7 @@ class Site:
             name = name.strip(); arg = arg.strip()
             if name == "fees_table": return self.fees_table()
             if name == "ron_fees_table": return self.ron_fees_table()
+            if name == "ron_states_table": return self.ron_states_table(arg)
             if name == "ron_fees_count": return str(len(json.loads((ROOT / "data" / "ron_fees.json").read_text())["states"]))
             if name == "state_index": return self.state_index()
             if name == "pages": return self.page_list(arg)
