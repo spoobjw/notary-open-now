@@ -212,6 +212,7 @@ class Site:
         ll = "".join(f'<li><a href="{self.href(p)}">{n}</a></li>' for n, p in legal)
         contact = CFG.get("contact_email") or ""
         contact_html = (f'<br>Contact: <a href="mailto:{esc(contact)}">{esc(contact)}</a>' if contact else "")
+        gsv = (f'<meta name="google-site-verification" content="{esc(CFG["google_site_verification"])}" />\n' if path == "/" and CFG.get("google_site_verification") else "")
         return f"""<!doctype html>
 <html lang="{CFG['language']}">
 <head>
@@ -225,7 +226,7 @@ class Site:
 <meta property="og:type" content="{'article' if meta.get('type')=='article' else 'website'}">
 <meta property="og:url" content="{esc(canon)}">
 <meta name="robots" content="index,follow">
-<link rel="stylesheet" href="{self.href('/style.css')}">
+{gsv}<link rel="stylesheet" href="{self.href('/style.css')}">
 {ldhtml}
 </head>
 <body>
