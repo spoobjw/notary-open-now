@@ -10,6 +10,8 @@ related: [/online/, /notary-fees-by-state/, /open/fedex-office-notary/, /open/mo
 ---
 **Many states cap a remote online notarization at $25 per act, but others set a lower fee, add a separate remote or technology charge, or set no dollar maximum at all.** For example, Florida caps the online notary's fee at [$25 per online notarial act](https://www.flsenate.gov/Laws/Statutes/2026/117.275), Texas allows [up to $25 in addition to the regular fee](https://statutes.capitol.texas.gov/Docs/GV/htm/GV.406.htm#406.111), and Ohio allows [up to $30 per online notarization plus a technology fee of up to $10 per session](https://codes.ohio.gov/ohio-revised-code/section-147.08). The notary's fee is not always the whole price: ask for the total before starting a session.
 
+To check whether a state authorizes online notarization at all, see [which states allow remote online notarization](/online/states-allowing-ron/).
+
 ## Remote and electronic notarization fees we verified
 
 We read the source linked in each row on December 28, 2026. The table covers {{ron_fees_count}} states. A state name links to our detailed guide for that state or, if there is none, to its row in the [main notary fee table](/notary-fees-by-state/). Dollar figures are maximums unless the row says otherwise.
