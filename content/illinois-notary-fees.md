@@ -26,7 +26,7 @@ related: [/notary-fees-by-state/, /states/, /online/, /free/, /open/]
 
 **What about the $25 "Section 3-102" exception?** The text of [5 ILCS 312/3-104(a)](https://www.ilga.gov/legislation/ilcs/documents/000503120K3-104.htm) still mentions "up to $25 for any notarial act performed pursuant to Section 3-102," which was a special notarial-record rule for Cook County residential real-property conveyances. However, [5 ILCS 312/3-102(k)](https://www.ilga.gov/Documents/legislation/ilcs/documents/000503120K3-102.htm) states that subsections (a) through (i) "shall not apply on and after July 1, 2018."
 
-**What about remote paper notarization?** Illinois separately authorizes remote notarization of paper documents over audio-video communication in [5 ILCS 312/6-102.5](https://www.ilga.gov/Documents/legislation/ilcs/documents/000503120K6-102.5.htm). That section does not establish a separate fee schedule of its own; fee caps remain governed by [5 ILCS 312/3-104](https://www.ilga.gov/legislation/ilcs/documents/000503120K3-104.htm) ($5 for non-electronic notarization, up to $25 for electronic notarial acts).
+**What about remote paper notarization?** Illinois separately authorizes remote notarization of paper documents over audio-video communication in [5 ILCS 312/6-102.5](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=000503120K6-102.5). That section does not establish a separate fee schedule of its own; fee caps remain governed by [5 ILCS 312/3-104](https://www.ilga.gov/legislation/ilcs/documents/000503120K3-104.htm) ($5 for non-electronic notarization, up to $25 for electronic notarial acts). See [remote ink notarization by state](/online/remote-ink-notarization-by-state/#illinois) for Illinois deadlines and other states' rules.
 
 ## Mandatory itemized receipts and upfront fee notice
 
@@ -68,6 +68,6 @@ Overcharging above Illinois's statutory fee caps carries criminal, civil, and ad
 - [5 ILCS 312/3-104 — Maximum fee (Illinois General Assembly, P.A. 104-83, eff. Jan. 1, 2026)](https://www.ilga.gov/legislation/ilcs/documents/000503120K3-104.htm)
 - [5 ILCS 312/3-102 — Notarial Record; Residential Real Property Transactions (sunsetted July 1, 2018)](https://www.ilga.gov/Documents/legislation/ilcs/documents/000503120K3-102.htm)
 - [5 ILCS 312/3-103 — Notice and non-English fee schedule posting](https://www.ilga.gov/Documents/legislation/ilcs/documents/000503120K3-103.htm)
-- [5 ILCS 312/6-102.5 — Remote notarization](https://www.ilga.gov/Documents/legislation/ilcs/documents/000503120K6-102.5.htm)
+- [5 ILCS 312/6-102.5 — Remote notarization](https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=000503120K6-102.5)
 - [14 Ill. Adm. Code § 176.540 — Notary Public and Electronic Notary Public Fees (Cornell LII)](https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-14-SS-176.540)
 - [14 Ill. Adm. Code § 176.970 — Complaints of Alleged Violations (Cornell LII)](https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-14-SS-176.970)
