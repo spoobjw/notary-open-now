@@ -44,7 +44,7 @@ We compared our findings with the [National Notary Association's list of remote 
 
 ## Before you start an online notarization
 
-1. Check which state's notary will perform the act. Oregon, for example, notes that notaries from other states may perform remote online notarizations for Oregonians ([Oregon Secretary of State](https://sos.oregon.gov/business/Pages/remote-online-notarization.aspx)).
+1. Read [how online notarization works](/online/how-online-notarization-works/) for what to prepare and what happens during the session, then check which state's notary will perform the act. Oregon, for example, notes that notaries from other states may perform remote online notarizations for Oregonians ([Oregon Secretary of State](https://sos.oregon.gov/business/Pages/remote-online-notarization.aspx)).
 2. Ask the agency, court, lender, or other party that requires the document whether it accepts an online notarization, and whether any document-specific restrictions apply.
 3. If you are outside the United States, expect additional conditions. [Colorado](https://www.coloradosos.gov/pubs/notary/FAQ/remote.html) limits remote notarizations for signers abroad to documents connected to the United States in specified ways.
 4. Compare prices in our [remote online notarization fee caps by state](/online/remote-notarization-fees-by-state/) guide and the [FedEx Office online notary](/open/fedex-office-notary/) example.
