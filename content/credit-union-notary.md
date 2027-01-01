@@ -8,7 +8,7 @@ published: 2026-12-14
 last_checked: 2026-12-14
 related: [/free/, /notary-fees-by-state/, /free/bank-of-america-notary/, /free/ups-store-notary/, /open/, /online/]
 ---
-**Many credit unions notarize for free, but usually only for their own members, and each credit union sets its own rules.** No federal rule requires a credit union to offer a notary: the NCUA's consumer site says to "contact the credit union directly for availability of product and service offerings" ([MyCreditUnion.gov](https://mycreditunion.gov/brochure-publications/brochure/credit-union-right-me)). The credit unions we checked differ on who is served, which documents they will notarize and whether outside documents cost extra, and one is ending notary service on December 30, 2026. So call your branch first and ask the questions below. If you pay a notary elsewhere, your state may cap the fee: see [notary fees by state](/notary-fees-by-state/).
+**Many credit unions notarize for free, but usually only for their own members, and each credit union sets its own rules.** No federal rule requires a credit union to offer a notary: the NCUA's consumer site says to "contact the credit union directly for availability of product and service offerings" ([MyCreditUnion.gov](https://mycreditunion.gov/brochure-publications/brochure/credit-union-right-me)). The credit unions we checked differ on who is served, which documents they will notarize and whether outside documents cost extra, and one announced that it would no longer offer notary service after December 30, 2026. So call your branch first and ask the questions below. If you pay a notary elsewhere, your state may cap the fee: see [notary fees by state](/notary-fees-by-state/).
 
 ## What five credit unions' own pages say
 
@@ -20,7 +20,7 @@ These are examples we read on 2026-12-14, not a ranking or a complete list. Your
 | BECU (Washington and other states) | "All BECU locations offer free notary services for BECU members, and non-members who are conducting BECU business." | [Notary Services](https://www.becu.org/support/notary-services) |
 | State Employees' Credit Union (North Carolina) | Notary "services are available for members at all branch locations" at "no cost." Its fee page lists "Notary service: $0" under "Services provided to members only." "SECU employees are unable to witness documents"; if you bring your own witnesses, the SECU notary "can notarize both the member's signature and witnesses' signatures." | [Branch Services](https://www.ncsecu.org/branch-services), [Account & Lending Fees](https://www.ncsecu.org/rates-fees/account-fees) |
 | Golden 1 (California) | "There is no fee for notary service on Golden 1 Credit Union documents." For other documents it points to its fee schedule. "Service availability may vary by location"; book through Customer Booking ("Meet with a Notary") to see which branches offer it. | [Golden 1 FAQ](https://www.golden1.com/help-center/faqs/does-golden-1-offer-notary-services) |
-| Boulder Dam Credit Union (Nevada) | Since June 15, 2026, only listed document types (for example DMV forms, simple affidavits, consent forms); it does not notarize real estate documents, wills, trusts, powers of attorney, or court documents. "Notary services will no longer be offered after December 30, 2026." | [Other Services](https://www.boulderdamcu.org/Other-Services/) |
+| Boulder Dam Credit Union (Nevada) | Since June 15, 2026, only listed document types (for example DMV forms, simple affidavits, consent forms); it does not notarize real estate documents, wills, trusts, powers of attorney, or court documents. "Notary services will no longer be offered after December 30, 2026." (announced end date; re-read December 31, 2026) | [Other Services](https://www.boulderdamcu.org/Other-Services/) |
 
 What the examples show:
 
@@ -28,7 +28,7 @@ What the examples show:
 - **"Free" can depend on the document.** Navy Federal and Golden 1 don't charge for their own documents but treat other documents differently. We could not open Golden 1's fee schedule PDF, so its fee for other documents is **unverified**.
 - **Some documents are excluded.** Navy Federal names wills, advance directives, I-9s and vital records; Boulder Dam names real estate, estate-planning and court documents. If your document is on a list like this, ask before you go.
 - **Witnesses aren't automatic.** SECU says its employees can't witness documents; bring your own if your document needs them.
-- **Services change.** Boulder Dam is a credit union that cut back and is now ending notary service, with dates posted on its own page.
+- **Services change.** Boulder Dam is a credit union that cut back its notary service and announced it would no longer offer the service after December 30, 2026, with dates posted on its own page.
 
 ## Shared branches (CO-OP): notary at another credit union
 
