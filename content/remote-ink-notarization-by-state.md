@@ -1,6 +1,6 @@
 ---
 title: "Remote ink notarization: paper documents signed over video"
-description: How remote ink notarization works for paper documents, with state deadlines, restrictions, and Washington's new rules starting January 1, 2027.
+description: How remote ink notarization works for paper documents, with state deadlines, restrictions, and Washington's rules in effect since January 1, 2027.
 path: /online/remote-ink-notarization-by-state/
 type: article
 hub: online
@@ -8,7 +8,7 @@ published: 2026-12-30
 last_checked: 2026-12-30
 related: [/online/, /online/states-allowing-ron/, /online/remote-notarization-fees-by-state/, /open/mobile-notary-travel-fees/]
 ---
-**Remote ink notarization is a way to notarize a paper document without the signer and the notary being in the same place.** The [New York Department of State](https://dos.ny.gov/notary-public-frequently-asked-questions) defines it as a notarial act using communication technology, with the signer and notary in different locations, that produces a paper document. It is available in some states under different rules. Connecticut's remote notarizations are done only on paper, North Carolina uses a temporary emergency video procedure, New York ended remote ink notarization after January 31, 2023, and Washington adds its own procedure beginning January 1, 2027. Sources are linked in the sections below.
+**Remote ink notarization is a way to notarize a paper document without the signer and the notary being in the same place.** The [New York Department of State](https://dos.ny.gov/notary-public-frequently-asked-questions) defines it as a notarial act using communication technology, with the signer and notary in different locations, that produces a paper document. It is available in some states under different rules. Connecticut's remote notarizations are done only on paper, North Carolina uses a temporary emergency video procedure, New York ended remote ink notarization after January 31, 2023, and Washington added its own procedures on January 1, 2027. Sources are linked in the sections below.
 
 ## States compared
 
@@ -23,7 +23,7 @@ This page covers 11 states whose rules we read on December 30, 2026. It is not a
 | [Maine](/online/remote-ink-notarization-by-state/#delaware-maine-and-north-dakota) | Available | Record and declaration are sent no later than 4 days after the act. [4 M.R.S. § 1915](https://legislature.maine.gov/statutes/4/title4sec1915.html) |
 | [North Carolina](/online/remote-ink-notarization-by-state/#north-carolina) | Temporary emergency procedure | Legible copy on the same day as signing; original also sent if an original wet-signed notarization is required. [G.S. 10B-25](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-25.html) |
 | [North Dakota](/online/remote-ink-notarization-by-state/#delaware-maine-and-north-dakota) | Available | Record and declaration are sent no later than 3 days after the act. [N.D.C.C. § 44-06.1-13.1](https://www.ndlegis.gov/cencode/t44c06-1.pdf) |
-| [Washington](/online/remote-ink-notarization-by-state/#washington) | **Begins January 1, 2027** | Record and declaration are sent no later than 3 days after the act. [RCW 42.45.280](https://app.leg.wa.gov/RCW/default.aspx?cite=42.45.280) |
+| [Washington](/online/remote-ink-notarization-by-state/#washington) | **Available since January 1, 2027** | Record and declaration are sent no later than 3 days after the act. [RCW 42.45.280](https://app.leg.wa.gov/RCW/default.aspx?cite=42.45.280) |
 | [Wyoming](/online/remote-ink-notarization-by-state/#wyoming) | Available for acknowledgments only | Signer submits the signed, dated paper document before the notary starts the act. [Wyo. Stat. § 32-3-111](https://wyoleg.gov/statutes/compress/title32.pdf) |
 | [New York](/online/remote-ink-notarization-by-state/#new-york) | **Not permitted** after January 31, 2023 | Remote notarization in New York is electronic only. [NY DOS](https://dos.ny.gov/notary-public-frequently-asked-questions) |
 | [California](/online/remote-ink-notarization-by-state/#california) | **Not currently available** from California notaries | California currently requires physical presence. [CA SOS](https://www.sos.ca.gov/notary/faqs) |
@@ -32,7 +32,7 @@ Fully online notarization, in which the notary completes an electronic document,
 
 ## Washington {#washington}
 
-Beginning **January 1, 2027**, under 2026 c 21, [RCW 42.45.280](https://app.leg.wa.gov/RCW/default.aspx?cite=42.45.280) gives Washington electronic records notaries two specific procedures for paper documents (the statute calls them "tangible records"). The notary must be located in Washington. The version in effect through December 31, 2026 does not contain these two procedures.
+Since **January 1, 2027**, under 2026 c 21, [RCW 42.45.280](https://app.leg.wa.gov/RCW/default.aspx?cite=42.45.280) gives Washington electronic records notaries two specific procedures for paper documents (the statute calls them "tangible records"). The notary must be located in Washington. The previous version, in effect through December 31, 2026, did not contain these two procedures.
 
 If the paper document is with the signer, subsection (5) describes these steps:
 
@@ -84,7 +84,7 @@ See [North Carolina notary fees](/states/north-carolina-notary-fees/) for fee li
 
 ## Delaware, Maine, and North Dakota {#delaware-maine-and-north-dakota}
 
-Delaware, Maine, and North Dakota use a declaration procedure much like the one Washington adopts in 2027. The signer signs the paper record and a declaration during a recorded session, sends both to the notary, and the notary completes the certificate after receiving them. These statutes also say the declaration procedure does not preclude another procedure for confirming that the notary has the same tangible record.
+Delaware, Maine, and North Dakota use a declaration procedure much like the one Washington adopted on January 1, 2027. The signer signs the paper record and a declaration during a recorded session, sends both to the notary, and the notary completes the certificate after receiving them. These statutes also say the declaration procedure does not preclude another procedure for confirming that the notary has the same tangible record.
 
 | State | Deadline for the signer to send the record and declaration | Source |
 | --- | --- | --- |
