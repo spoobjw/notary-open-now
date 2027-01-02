@@ -36,7 +36,7 @@ What the examples show:
 
 Some states cap what a notary may charge, and the unit differs by state (per signature, per act or per signer). Two examples from the table:
 
-- **California:** the current maximum is $15 per signature for an acknowledgment, rising to $20 on January 1, 2027. See [California notary fees](/states/california-notary-fees/). The AAA prices listed above for California are at or below the current cap.
+- **California:** since January 1, 2027, the current maximum is $20 per signature for an acknowledgment ([Gov. Code § 8211](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8211)). See [California notary fees](/states/california-notary-fees/). The AAA pages for ace.aaa.com and Mountain West still listed $15 per signature for non-members when re-read on January 1, 2027; the AAA prices listed above are below the current California cap.
 - **New Jersey:** the maximum is $2.50 per act for most notarizations ([New Jersey row](/notary-fees-by-state/#nj)), the same amount as AAA South Jersey's charge for each document after the first five.
 
 Which states the ace.aaa.com price list applies in is not stated on that page, and it also tells you to contact your branch for pricing (**unverified**). Compare any quoted price with your state's row in [notary fees by state](/notary-fees-by-state/).
