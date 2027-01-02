@@ -82,8 +82,8 @@
     {
       "abbr": "CA",
       "name": "California",
-      "fee": "$15 per signature",
-      "detail": "Acknowledgment: $15 for each signature. Jurat or oath: $15. No fee may be charged to notarize vote-by-mail ballot envelopes, and none to a U.S. veteran for certain benefit claims.",
+      "fee": "$20 per signature",
+      "detail": "Acknowledgment: $20 for each signature. Jurat or oath: $20. No fee may be charged to notarize vote-by-mail ballot envelopes, and none to a U.S. veteran for certain benefit claims.",
       "cite": "Cal. Gov. Code § 8211",
       "remote": "Remote notarization not yet implemented",
       "status": "verified",
@@ -97,7 +97,7 @@
           "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1597"
         ]
       ],
-      "note": "Rising on January 1, 2027: AB 1597 (Stats. 2026, ch. 39) raises the acknowledgment fee to $20 per signature and the jurat/oath fee to $20."
+      "note": "Effective January 1, 2027: AB 1597 (Stats. 2026, ch. 39) raised the acknowledgment fee from $15 to $20 per signature and the jurat/oath fee from $15 to $20. Re-checked January 1, 2027."
     },
     {
       "abbr": "CO",
