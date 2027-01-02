@@ -31,6 +31,8 @@ If the document itself needs to stay on paper, see [remote ink notarization by s
 
 Some states do not authorize their own notaries to perform remote online notarizations—for example, [Georgia](/states/georgia-notary-fees/) (where 2025–2026 RON bill HB 289 did not pass)—while others such as [North Carolina](/states/north-carolina-notary-fees/) have enacted a $25 statutory cap under RENA but have not yet licensed permanent platforms. The last column of the [main fee table](/notary-fees-by-state/) lists remote figures from the National Notary Association's chart for every state. Treat those as secondary and check the state source linked in each row.
 
+California is another example: its notaries still require the signer to appear in person. For what an in-person California notarization costs, see [California notary fees in 2027](/states/california-notary-fees/).
+
 Platforms often add their own service or technology charges on top of the notary's fee, and some states regulate that separately. Compare the all-in price before you start a session.
 
 Example of a published retail price: [FedEx Office's online notary service](/open/fedex-office-notary/) (with Notarize) lists $25 for one document, $15 per additional seal and $15 per witness, and it does not take documents for use outside the U.S.

@@ -20,7 +20,7 @@ related: [/notary-fees-by-state/, /states/, /online/, /free/, /open/]
 | Electronic oaths or affirmations without a signature | [N.C.G.S. § 10B-31(3a)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-31.html) | Per person (credible witness oaths exempt) | $15.00 |
 | Remote electronic notarization (Part 4A of Article 2) | [N.C.G.S. § 10B-31(4)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-31.html) | Per notarized principal signature | $25.00 (not yet live; platforms pending licensure) |
 | Absentee ballot application or certificate witnessing | [N.C.G.S. § 10B-30(d)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-30.html) | Per ballot | $0.00 (fee prohibited) |
-| Mobile notary travel reimbursement | [N.C.G.S. § 10B-31(5)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-31.html) | Per mile (with prior written agreement) | Actual mileage at IRS business rate (76¢/mi for Jul–Dec 2026) |
+| Mobile notary travel reimbursement | [N.C.G.S. § 10B-31(5)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-31.html) | Per mile (with prior written agreement) | Actual mileage at IRS business rate (76.5¢/mi beginning Jan. 1, 2027) |
 
 Compare North Carolina against neighboring states such as [Georgia](/states/georgia-notary-fees/) ($2 per act) in the [50-state notary fee table](/notary-fees-by-state/#nc).
 
@@ -49,7 +49,7 @@ If you are considering an out-of-state online notary platform on our [online not
 ## Mobile notary travel fees and retail pricing
 
 - **Statutory mileage cap:** Under [N.C.G.S. § 10B-31(5)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_10B/GS_10B-31.html), a notary may charge **actual mileage at the federal business mileage rate** *only* if the principal agrees to the travel reimbursement **in writing prior to the travel**.
-- **2026 IRS business mileage rate:** Per the [IRS standard mileage rates](https://www.irs.gov/tax-professionals/standard-mileage-rates), the federal business mileage rate for **July 1 – December 31, 2026** is **76 cents per mile** (IR-2026-29; it was 72.5 cents per mile from January 1 – June 30, 2026 under IR-2025-128).
+- **2027 IRS business mileage rate:** Per the [IRS announcement of December 28, 2026](https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027), the federal business mileage rate **beginning January 1, 2027** is **76.5 cents per mile** (IR-2026-155; it was 76 cents per mile from July 1 – December 31, 2026 under IR-2026-29).
 - **Flat mobile or convenience fees:** Whether a North Carolina mobile notary may charge a flat travel or after-hours convenience fee beyond actual IRS-rate mileage is **unverified** in § 10B-31. Ask for an itemized written quote separating the per-signature notarial fee from any mileage or administrative charge before the notary travels.
 - **Retail stores and banks:** Retail counters such as [The UPS Store](/free/ups-store-notary/) set their own prices within state law, while many banks and credit unions notarize free for account holders (see [free notaries](/free/) and [Bank of America notary](/free/bank-of-america-notary/)). For evening or weekend options, see [open-now notaries](/open/).
 
